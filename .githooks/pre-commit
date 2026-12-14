@@ -1,0 +1,8 @@
+#!/bin/sh
+# 🔒 Gesture recognition is locked (GESTURES_LOCKED.md). A commit that changes a locked file without the double check
+# (gesture_lock.py approve) is refused. Enable once per clone:   git config core.hooksPath .githooks
+# Branches without the lock (no committed gesture_lock.json yet) are not checked.
+git cat-file -e :DigiPhantStarter/Tracking/gesture_lock.json 2>/dev/null || exit 0
+PY=python3
+command -v "$PY" >/dev/null 2>&1 || PY=python
+"$PY" DigiPhantStarter/Tracking/gesture_lock.py verify --staged >/dev/null || { "$PY" DigiPhantStarter/Tracking/gesture_lock.py status --staged; exit 1; }

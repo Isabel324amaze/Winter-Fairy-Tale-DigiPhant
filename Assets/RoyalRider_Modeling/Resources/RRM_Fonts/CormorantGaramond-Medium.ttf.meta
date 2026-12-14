@@ -1,0 +1,23 @@
+fileFormatVersion: 2
+guid: ff44f121ad54846cda11c4dbb92c90d3
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 18
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Cormorant Garamond Medium
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 6608ded42f82b48aa8b612ed75294727, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  subsetRecipes: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

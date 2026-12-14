@@ -1,0 +1,55 @@
+{
+  "files": {
+    ".githooks/pre-commit": "727e4be0f0386cd5eedca64faaca2fa398bd75202eccc9acc2c89ee1e0896a75",
+    ".github/workflows/gesture-lock.yml": "5d01ee3095379c7908275112ce89ccd2f11e9329c1d447418671c7dbd02d6466",
+    "Assets/DigiPhant/Editor/GestureLockCheck.cs": "4a3ff1e17b8576fdaccbc79567c847a47a24292500b5aa1825825d51385699e6",
+    "Assets/DigiPhant/Runtime/DigiPhantCameraPreview.cs": "783e4b0ac93f842a32ece92f0da8ed008cf4494de96a095e2c25769cc6b6d733",
+    "Assets/DigiPhant/Runtime/DigiPhantController.cs": "5d3017578966f7ac112ac7b32aae6f6675a1724df84bd6c5f15cf52de6bdcb20",
+    "Assets/DigiPhant/Runtime/DigiPhantRhythmRide.cs": "2f5d5c6d6b23708bc8566f453f07443c71117f640bab3673ee5b408861d4d82c",
+    "Assets/DigiPhant/Runtime/GestureBeatLane.cs": "3d8907967f9a74b1ff8126c258a3de3976370a68ba14bba7b61465315c184042",
+    "Assets/DigiPhant/Runtime/GestureGuide.cs": "386966c08d4c9039655a64e4e025a74c5f20c9ade9a95989259c151bb1b87fd3",
+    "Assets/DigiPhant/Runtime/GiraffeDiamondRide.cs": "482ec520c1fb89294b4aa69cbcfe2c430fef13ba0c676e8b49af48976a3dfdae",
+    "Assets/DigiPhant/Runtime/PlayerGestureConfirmation.cs": "412cbc19f6da7d143e40cc455a435b9429964618744b3e167c7bf822f84522f1",
+    "Assets/DigiPhant/Runtime/RideWaterShop.cs": "e135313b18698a0a2e8a323bc66bb0426ea4c7b64a5bd40c0d2d7ebae9a5a545",
+    "DigiPhantStarter/Tracking/bridge.py": "79ecce8100312e5517372849cc1c220405f214141ce00b2aab58cb558b8e443e",
+    "DigiPhantStarter/Tracking/computer_webcam.py": "5da66b352a9272ff40d1f64a5d54d12cf80f3f1027239c111d60906eeeb1094d",
+    "DigiPhantStarter/Tracking/gesture_lock.py": "a3a0f73fe4d2f4055685325c39648a61ac79c4840dcaa0c66ff5c428ce753549",
+    "DigiPhantStarter/Tracking/mac_webcam.swift": "c7a4e41c90c142e98b258a3d7f0ea526bc8aa1bd6a9c700ad9fb9699cf03b0aa",
+    "DigiPhantStarter/Tracking/pose_landmarker_full.task": "ff4ab81ef8064f339c722a8dca43936a0f539e0d5c9a786b310f4a7388f90501",
+    "DigiPhantStarter/Tracking/requirements.txt": "4c7de18efd459bdd0227b8bc11ada8ffafc66f61efde34016412647c3bee4d1d",
+    "DigiPhantStarter/Tracking/test_bridge.py": "0ba67d76b7f51dc022a8c1b2a28b64594a1d5f6fb3aa87ff31c761cb17e00194",
+    "DigiPhantStarter/Tracking/test_gesture_lock.py": "71b245f579c9723cacfa84b8e7cf699e37e071f7b476753ce18946dbb780aeba",
+    "GESTURES_LOCKED.md": "cdb592a5bdb3947ddef846d49db5e2f73ae9351180d4dd46189ecc91121f7677"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "files": [],
+      "reason": "Initial lock requested by Carl after the three-player webcam test. Freeze all gesture recognition. Future changes require two confirmations. Carl approved the existing version and requested no password. Recorded at Carl's request; later gameplay changes go through gesture_lock.py approve."
+    },
+    {
+      "date": "2026-12-03",
+      "files": [
+        "Assets/DigiPhant/Runtime/GestureBeatLane.cs"
+      ],
+      "reason": "carl"
+    },
+    {
+      "date": "2026-12-03",
+      "files": [
+        "Assets/DigiPhant/Runtime/GestureBeatLane.cs"
+      ],
+      "reason": "Lillia disliked the appearance. The visual change was reverted."
+    },
+    {
+      "date": "2026-12-13",
+      "files": [
+        "GESTURES_LOCKED.md",
+        "DigiPhantStarter/Tracking/gesture_lock.py"
+      ],
+      "reason": "English submission packaging. Translated the lock guide, confirmation text and history. The recognition implementation and all gameplay thresholds retain their original fingerprints. Original version 3 manifest seal: 0e147d93e26e1395699958789836ac9cf02418fcc198b4a4e14b286471b95d2b."
+    }
+  ],
+  "seal": "0e5d9830180b4c687e01502b2a2f65edcb403a964564654d6ba7fe0e7748437d",
+  "version": "3-en"
+}

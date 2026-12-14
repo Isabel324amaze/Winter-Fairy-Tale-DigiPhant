@@ -1,0 +1,271 @@
+fileFormatVersion: 2
+guid: b0c922f515a5b4479bba4b3558a09816
+ModelImporter:
+  serializedVersion: 24600
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_VM_AccentCandle
+    second: {fileID: 2100000, guid: 253b145ebc4f34b37bbe312ce0e6bb80, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_VM_AccentGhost
+    second: {fileID: 2100000, guid: c6faed06babdd41c5a4d9b02e6162ff5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_VM_AccentGiant
+    second: {fileID: 2100000, guid: 26e3d0de9eff044d19105bab18307831, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_VM_BodyMint
+    second: {fileID: 2100000, guid: 5952b2ddb675a4f4f99671bd3cf716b7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_VM_BottleIce
+    second: {fileID: 2100000, guid: 03404b66f387641d8a5a7d0f1c85b470, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_VM_BottleLavender
+    second: {fileID: 2100000, guid: eb341497e8a434abfbf489a999e33bf0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_VM_BottlePink
+    second: {fileID: 2100000, guid: 225913a1016214df29680a1ea78aa35a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_VM_BucketButter
+    second: {fileID: 2100000, guid: cfd4feb6db1714b6ca661363f303318a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_VM_BucketIce
+    second: {fileID: 2100000, guid: a221f0c8bc4ce4000866a732e3b2fccb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_VM_BucketLavender
+    second: {fileID: 2100000, guid: b2c4e4ce968d24f3297d971cff129a55, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_VM_BucketMilk
+    second: {fileID: 2100000, guid: 606ea64dfe1d644718e298068baa3bf7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_VM_BucketMint
+    second: {fileID: 2100000, guid: 19d17219a24114f398d606ec9b0a0315, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_VM_BucketPeach
+    second: {fileID: 2100000, guid: e294154419c9d49e5badd0bbb0272bce, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_VM_BucketPink
+    second: {fileID: 2100000, guid: 7e8d5a96ec2bb4409bedce1dad082e2c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_VM_ButtonPink
+    second: {fileID: 2100000, guid: b8ca7289c408f4ddeb1b3278741fefff, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_VM_Cream
+    second: {fileID: 2100000, guid: 143a74bb63f9645afa38b03b5158d4fc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_VM_Glass
+    second: {fileID: 2100000, guid: 37e3dbe51ec0d45389dadde385e86b85, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_VM_GlowAccentCandle
+    second: {fileID: 2100000, guid: fe6e96006a8664b4eb379b9bfb73b6cf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_VM_GlowAccentGhost
+    second: {fileID: 2100000, guid: 4282eab67cd3044d4a0917bb15f0abb9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_VM_GlowAccentGiant
+    second: {fileID: 2100000, guid: b8abc6447e66e4b838ed56df59d52267, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_VM_GlowDrop
+    second: {fileID: 2100000, guid: 4f25c5a2f9c6d4d5db5eac65da4261e7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_VM_GlowWarm
+    second: {fileID: 2100000, guid: 5aad7922d899c40768da66b4a71476cb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_VM_IconBlue
+    second: {fileID: 2100000, guid: c4a85fcffd3ca4ef6a010f0be536ec2e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_VM_IconGold
+    second: {fileID: 2100000, guid: 9c953551b0d164464a9ec69a69cc208b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_VM_Ink
+    second: {fileID: 2100000, guid: fb7e99ab6356a4720875adc28a3d913d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_VM_InnerMint
+    second: {fileID: 2100000, guid: 3986d88b24e7343ac9add3bcae5a373d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_VM_Silver
+    second: {fileID: 2100000, guid: 72ba4fddf74df4e8b89c7adcaec8857e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_VM_Snow
+    second: {fileID: 2100000, guid: 567cc8e3cf04049eda08a31501b4c145, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_VM_StickerLavender
+    second: {fileID: 2100000, guid: e84f13ebe81c14566bf934d881651833, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_VM_Water
+    second: {fileID: 2100000, guid: d32fe6c7f5a0e48c083c3fc33dfb813c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_VM_WaterLine
+    second: {fileID: 2100000, guid: 01430b233ce9141c6b13de17f3954813, type: 2}
+  materials:
+    materialImportMode: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    preBakeConvexCollisionMesh: 0
+    preBakeTriangleCollisionMesh: 0
+    importPhysicalCameras: 1
+    importVisibility: 0
+    importBlendShapes: 0
+    importCameras: 0
+    importLights: 0
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    importUVs: -1
+    importVertexColors: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+    calculateBlendshapeNormalsDeltaFromImportedNormals: 0
+  referencedClips: []
+  importAnimation: 0
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 0
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

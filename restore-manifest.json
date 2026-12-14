@@ -1,0 +1,2442 @@
+{
+ "Assets/DigiPhant/CircusElephant/Circus Elephant.fbx": [
+  "team",
+  "684ca8dd018b7f5a8354300c6f908f9920f39912b27082e51a8e2fe9507f419a"
+ ],
+ "Assets/DigiPhant/CircusElephant/Ear Cloth.png": [
+  "team",
+  "d32b677ea0074308d4ad40482426285100b55a8d4ace7e7cae366556e34bbafe"
+ ],
+ "Assets/DigiPhant/CircusGiraffes/Circus Giraffe 3.fbx": [
+  "team",
+  "7ded8d82d7194a35daf3e43c82793fe170fee5770c52b6c8a72cb9016b9cba25"
+ ],
+ "Assets/DigiPhant/CircusGiraffes/Circus Giraffe 6.fbx": [
+  "team",
+  "8bff4b1c2532e4ba48a97a12efc73a5620f6adecf92ab29cffa18b8c6b75891b"
+ ],
+ "Assets/DigiPhant/CircusGiraffes/Long Face Materials/Harlequin Cotton.png": [
+  "team",
+  "c6656b8fafd82c95e320277f54a3e0d5f5817fb98bb9176dc457f57f006db738"
+ ],
+ "Assets/DigiPhant/Elephant Gesture Hands.fbx": [
+  "team",
+  "50b30687d0a68cc6895c810803d624182ca0855df529f7ccef481c8746b8aabd"
+ ],
+ "Assets/DigiPhant/FeltElephant/Continuous Felt Torso.asset": [
+  "team",
+  "8e7aada126e2cffbf05f76472d82abbc0b44fd81b436a4f126d3235875c6eafa"
+ ],
+ "Assets/DigiPhant/FeltElephant/Crown Seam.asset": [
+  "team",
+  "a5b85b450275766b8152984bccf513fb2263d4a64c6d8fc0a3104b801e928275"
+ ],
+ "Assets/DigiPhant/FeltElephant/Drooping Felt Ear 1.asset": [
+  "team",
+  "67c42fe915f474b52536364373b05d2953ad2dbec827f53363d406d3ba173316"
+ ],
+ "Assets/DigiPhant/FeltElephant/Drooping Felt Ear.asset": [
+  "team",
+  "d5e623ebdfa495090431b002b56ae35623d3c8f93419db30e80337ed46cf6910"
+ ],
+ "Assets/DigiPhant/FeltElephant/Ear Hem 1.asset": [
+  "team",
+  "95668245bdecfd20d1780aeecbad16ef2093545edd13b6aa4a97f1cf869078d2"
+ ],
+ "Assets/DigiPhant/FeltElephant/Ear Hem.asset": [
+  "team",
+  "3949d26c1595d2586d9af4d10b45a664411d9a2114c296bc3dda5c08a3858dab"
+ ],
+ "Assets/DigiPhant/FeltElephant/Felt Trunk.asset": [
+  "team",
+  "635170b795b812d5304a0c8633b6909fe89188b1fcebf7b35b8b17d8a6e83f24"
+ ],
+ "Assets/DigiPhant/FeltElephant/Folded Hind Leg 1.asset": [
+  "team",
+  "d29b9e2a72aa729cc4b672333b4d6b8bcd4359971baa1fb0459f11aaadd6b738"
+ ],
+ "Assets/DigiPhant/FeltElephant/Folded Hind Leg.asset": [
+  "team",
+  "615bc8536d219a43ca6efa27795dccad3d5a12de136551ebf1d396f7094cb94b"
+ ],
+ "Assets/DigiPhant/FeltElephant/Forehead Panel Seam.asset": [
+  "team",
+  "d747d2c5cc11afede1eca96d969e2ca245447ecb91b28937a8487b307aab6a89"
+ ],
+ "Assets/DigiPhant/FeltElephant/Front Paw Hem 1.asset": [
+  "team",
+  "673136fb3fe77abf43e36c83cfedd86ea6397fccaba4ba12bb472b0936328b81"
+ ],
+ "Assets/DigiPhant/FeltElephant/Front Paw Hem.asset": [
+  "team",
+  "23e4b937e85c294d6b0a40f4949d45d118396bfbe80b02441df940393170b4bc"
+ ],
+ "Assets/DigiPhant/FeltElephant/Pink Ear Lining 1.asset": [
+  "team",
+  "f707c6a556e62b5b2aa09b5cb618259cb06188f4f6c4884500fab358926bbbbe"
+ ],
+ "Assets/DigiPhant/FeltElephant/Pink Ear Lining.asset": [
+  "team",
+  "ceb9ebaf63adaf688beac0d41debc337d81d99efc8f8bb8e5d2bcbd18e90cc29"
+ ],
+ "Assets/DigiPhant/FeltElephant/Rear Sole Hem 1.asset": [
+  "team",
+  "b58b797b449992957fdb7fdd0294394c5ac4252d989dc1b2f4cd10bf5e1d68bf"
+ ],
+ "Assets/DigiPhant/FeltElephant/Rear Sole Hem.asset": [
+  "team",
+  "59d6def53434f3daee5dc5357e380e5932285e866ffdef6ca97b9e693fd1df81"
+ ],
+ "Assets/DigiPhant/FeltElephant/SeatedPreview/Continuous Felt Torso.asset": [
+  "team",
+  "5af27d324cee71d77df71145d4fac953375710615e5f588cb835e9d78d744a4e"
+ ],
+ "Assets/DigiPhant/FeltElephant/SeatedPreview/Drooping Felt Ear 1.asset": [
+  "team",
+  "06c22432ad1d0d62f728869d145f756738ca763dfb2c64abf2be630cbe41885b"
+ ],
+ "Assets/DigiPhant/FeltElephant/SeatedPreview/Drooping Felt Ear.asset": [
+  "team",
+  "ce3eb6260d1e9f97122d1a914c2ef0120283a33d9019174abcd9e32f3b59151e"
+ ],
+ "Assets/DigiPhant/FeltElephant/SeatedPreview/Ear Hem 1.asset": [
+  "team",
+  "7166940eaefadbe3299b1770579459d844f167791fa9e97d5f5ad9ea4d1f11cd"
+ ],
+ "Assets/DigiPhant/FeltElephant/SeatedPreview/Ear Hem.asset": [
+  "team",
+  "95f4030d474749891f407ac7415a6286933bb5cc16caa1aca2a32d1a254453e8"
+ ],
+ "Assets/DigiPhant/FeltElephant/SeatedPreview/Felt Trunk.asset": [
+  "team",
+  "af8961bee0c2db566aa27b4f125b06881c3240f5063c7017685dada3189dc9d0"
+ ],
+ "Assets/DigiPhant/FeltElephant/SeatedPreview/Folded Hind Leg 1.asset": [
+  "team",
+  "761fbdb69c5aeb346b8150e9ea9dff41f637a4c3bd0b973fbaa40e7849b724c7"
+ ],
+ "Assets/DigiPhant/FeltElephant/SeatedPreview/Folded Hind Leg.asset": [
+  "team",
+  "f609395974ee7573c36e315a8909b24581f876124eeb07575cc3c4a032003b1d"
+ ],
+ "Assets/DigiPhant/FeltElephant/SeatedPreview/Pink Ear Lining 1.asset": [
+  "team",
+  "09f7b8f02326e6cdbc2a51475b8950871c1d6af61cb4597e1caa0c5fa5bd5efe"
+ ],
+ "Assets/DigiPhant/FeltElephant/SeatedPreview/Pink Ear Lining.asset": [
+  "team",
+  "409a865a6d4579c82d9b148e75909f5ebe36f1cd91e441137ed88ffda43c816a"
+ ],
+ "Assets/DigiPhant/FeltElephant/SeatedPreview/Soft Front Leg 1.asset": [
+  "team",
+  "3050e1c244366b3693b86a6be696c7baf90b01c8f8e5b7d8162497a25d75c1fd"
+ ],
+ "Assets/DigiPhant/FeltElephant/SeatedPreview/Soft Front Leg.asset": [
+  "team",
+  "d601c18294ae7a15664726222632aa7529f6ef4fc41b53e0abb3410466ad5860"
+ ],
+ "Assets/DigiPhant/FeltElephant/SeatedPreview/Soft Tail.asset": [
+  "team",
+  "fb5b6d1a288d12ff6e26f236e514158c3648cf4c200a65856170e8de67cd9eb5"
+ ],
+ "Assets/DigiPhant/FeltElephant/Soft Front Leg 1.asset": [
+  "team",
+  "f58f6f2c52a594c32e60c7608ada756e5c13970d2f813068d0c233f13253aaa7"
+ ],
+ "Assets/DigiPhant/FeltElephant/Soft Front Leg.asset": [
+  "team",
+  "0e94c10bc7b97c96f47a7757ad2b50298fd16c0f8d3dd6c1f965cab751092c4a"
+ ],
+ "Assets/DigiPhant/FeltElephant/Soft Tail.asset": [
+  "team",
+  "b2d30eeef3c5baef872c8550ae19bf9324f29cd0e623c892e9f926af246fda9f"
+ ],
+ "Assets/DigiPhant/FeltElephant/Wool Fibers Normal.png": [
+  "team",
+  "0ad9605ca12d7cb7143f822b045e555ad91d260938eabbe20b413732306c2ec0"
+ ],
+ "Assets/DigiPhant/FeltElephant/Wool Grain.png": [
+  "team",
+  "0ad9605ca12d7cb7143f822b045e555ad91d260938eabbe20b413732306c2ec0"
+ ],
+ "Assets/DigiPhant/Resources/BossBattle/Birthday Procession.ogg": [
+  "team",
+  "bc87444e95f1bbd0add90745ee2e58a4e116659d33332bccbba031b597fd8fbe"
+ ],
+ "Assets/DigiPhant/Resources/BossBattle/BirthdayMedallion.jpg": [
+  "team",
+  "f09ba74f5e3ec0216a7eb290f9e5107fdc326d40cf4d305c59552f13704572e4"
+ ],
+ "Assets/DigiPhant/Resources/BossBattle/Bucket.png": [
+  "team",
+  "a41450d3540435c8b52e9be0c00a04a31c30ed920fd0981afe82bdd0ac5e8603"
+ ],
+ "Assets/DigiPhant/Resources/BossBattle/Clearing.png": [
+  "team",
+  "24356f663facd7759766b3a796d2ee9b3d6c314cec95b051797eca0787940f84"
+ ],
+ "Assets/DigiPhant/Resources/BossBattle/FrostedSpruce.png": [
+  "team",
+  "6046e1019c93ff9af51b2e530b55b7e29e1c2f023cd00776a23ff4702ff29721"
+ ],
+ "Assets/DigiPhant/Resources/BossBattle/GhostMineGallery.png": [
+  "team",
+  "4d5a5c3c2067348b87e66c38b26033c35f1aa1a686953f35e59e9066d33086b5"
+ ],
+ "Assets/DigiPhant/Resources/BossBattle/Guobao Tegong 2 Theme Loop.wav": [
+  "team",
+  "0d0a059f0a06a95fb35e6ca8fb291510c6a67d584065719a705c5562e7fa2787"
+ ],
+ "Assets/DigiPhant/Resources/BossBattle/Guobao Tegong 2 Theme.wav": [
+  "team",
+  "5bb472349092df80d8663e625a40bb7ccbf86f7af233438e6fa0c8f11b85a20a"
+ ],
+ "Assets/DigiPhant/Resources/BossBattle/Lanterns Below.ogg": [
+  "team",
+  "50eead107ba91f696d38b4d4b61eeef7aec3bbf7c543ceeb8f144a7e11eb5b0a"
+ ],
+ "Assets/DigiPhant/Resources/BossBattle/Medallion.png": [
+  "team",
+  "1696a25791354207a2434541169cea818232b94de126c89c23d43149089df686"
+ ],
+ "Assets/DigiPhant/Resources/BossBattle/Mistwood Nocturne.ogg": [
+  "team",
+  "89f9d1f11baa0d8d0af1fdcb8b3a635369979d88014ecd528600c79355a31e8a"
+ ],
+ "Assets/DigiPhant/Resources/BossBattle/MistwoodEnamel.png": [
+  "team",
+  "3235df013b74c48bc04eb6a96cda373f256cc801c96399dbebf3a73247b5ec80"
+ ],
+ "Assets/DigiPhant/Resources/BossBattle/Plate.png": [
+  "team",
+  "4732904691ce6ce2395e310252ca4b41514c1f269d5ab6c044cde59262664393"
+ ],
+ "Assets/DigiPhant/Resources/BossBattle/Splash.wav": [
+  "team",
+  "e6bacd6201646f5de72e23360ef53463bed41e7610de7d7d753a66139465836f"
+ ],
+ "Assets/DigiPhant/Resources/BossNotices/Victory-candle.png": [
+  "team",
+  "b9adac8c81c8347433fb2e05eb1344c0d236908ea7fb316d9a66605a5f378cb3"
+ ],
+ "Assets/DigiPhant/Resources/BossNotices/Victory-coal.png": [
+  "team",
+  "b1c0970d6d73b11174591058506b5ab53ba705dc843c857281f4adce23630581"
+ ],
+ "Assets/DigiPhant/Resources/BossNotices/Victory-ghost.png": [
+  "team",
+  "82f8948fd3dd77cd4cd71aaa7553a9072e1f39e656c217e5418d040149ff917d"
+ ],
+ "Assets/DigiPhant/Resources/BossNotices/Victory-giant.png": [
+  "team",
+  "11ddfa276dabfdd9ffbcacfe4e2c3bd0697fe5b15fcf9fd18e17e0e6c025e508"
+ ],
+ "Assets/DigiPhant/Resources/BossNotices/Warning-candle.png": [
+  "team",
+  "c07cc27536490420b637a3c25ab45c27cab4b93a92b04f61c1eaa40424e285a5"
+ ],
+ "Assets/DigiPhant/Resources/BossNotices/Warning-coal.png": [
+  "team",
+  "1cefee247f2dd3becf1278856e8797b0e091b3753d5d36ddbd35573d293d70b1"
+ ],
+ "Assets/DigiPhant/Resources/BossNotices/Warning-ghost.png": [
+  "team",
+  "9a190966995d574148cb84d77368837c72464b5e987e2403b85dcef52314d0bb"
+ ],
+ "Assets/DigiPhant/Resources/BossNotices/Warning-giant.png": [
+  "team",
+  "f2ac27dd2528555c44417c9e3c937e040333834ca0a9f25c407b7b0cafe6254a"
+ ],
+ "Assets/DigiPhant/Resources/DigiPhantRhythm/Carousel Waltz.ogg": [
+  "team",
+  "afbab94e1f6fe0031e4acf019b1e0c0945c28cbf14853874ea5362879a6a957f"
+ ],
+ "Assets/DigiPhant/Resources/DigiPhantRhythm/Christmas Rap.mp3": [
+  "team",
+  "9bc1978f489cdeec800f29b8407da56550d30cc62193a9c9d8b59bdcd7f361c2"
+ ],
+ "Assets/DigiPhant/Resources/DigiPhantRhythm/Hands/ArmBoth.png": [
+  "team",
+  "56c1efed09897f49e3c9ff3bd8a3e11baba74aae7ba2157a3c0f6d23d81cfff2"
+ ],
+ "Assets/DigiPhant/Resources/DigiPhantRhythm/Hands/ArmLeft.png": [
+  "team",
+  "3bbee8040fe9a6f1c7bd5de1bdaf9d4fbd6169728f08202cc90923c0f9a98a71"
+ ],
+ "Assets/DigiPhant/Resources/DigiPhantRhythm/Hands/ArmRight.png": [
+  "team",
+  "355485576f46bb9f1a0237eb5aba1f915c6b176bad7677bb3f71808319273369"
+ ],
+ "Assets/DigiPhant/Resources/DigiPhantRhythm/Hands/Coin.png": [
+  "team",
+  "5cb73b0f8d442bb00f059542fa6d17cf0ae111772c121f2c374b4dcd85c9d620"
+ ],
+ "Assets/DigiPhant/Resources/DigiPhantRhythm/Hands/Diamond.png": [
+  "team",
+  "f528b1c455faaaa2ac0906b2f1294a1d1f51ce19a3ae7e315aef20524818e214"
+ ],
+ "Assets/DigiPhant/Resources/DigiPhantRhythm/Hands/Fist.png": [
+  "team",
+  "be2d3198a6ab01e68b14c6e6c371e89f7abd7355f4878664bc2e77db30fdf4b9"
+ ],
+ "Assets/DigiPhant/Resources/DigiPhantRhythm/Hands/LeanLeft.png": [
+  "team",
+  "52af3d1511e35291b7191a83445fced28166c58cb0a92f9f29e2efa0db8b97ec"
+ ],
+ "Assets/DigiPhant/Resources/DigiPhantRhythm/Hands/LeanRight.png": [
+  "team",
+  "df5668dae2bc7fd1d3503f36e460039345498e77bdbef952921f4af4ddc132d8"
+ ],
+ "Assets/DigiPhant/Resources/DigiPhantRhythm/Hands/Left.png": [
+  "team",
+  "fa904e850e4854527e80ed83b48aabdd7ccec3d0b6584c2d65945912e1ea6e31"
+ ],
+ "Assets/DigiPhant/Resources/DigiPhantRhythm/Hands/Open.png": [
+  "team",
+  "2505c86d86f6c1c852b8b7f987eb7c5abe32d4de57b11fc98779d9878e3e500c"
+ ],
+ "Assets/DigiPhant/Resources/DigiPhantRhythm/Hands/Right.png": [
+  "team",
+  "04be967a65b121b87e97f62f21ca640ae14e14663b3e5205d09d954382afcc41"
+ ],
+ "Assets/DigiPhant/Resources/DigiPhantRhythm/Hands/Up.png": [
+  "team",
+  "c428d647a20676d35bca928f21dc5edc3d6db03bb0a965923aa3719b4f546e14"
+ ],
+ "Assets/DigiPhant/Resources/Friends/CandleFriend/CandleFriend.fbx": [
+  "team",
+  "0128949773038663e0287262f59cbdb1118ce9d71095e2112c78f407c6d37040"
+ ],
+ "Assets/DigiPhant/Resources/Friends/CandleFriend/CandleFriend_Flame.asset": [
+  "team",
+  "0631ebafed9e86e25184447eb75513f2a5fb8e3bb7e220f935d02c1c102b1a49"
+ ],
+ "Assets/DigiPhant/Resources/Friends/GhostFriend/GhostFriend.fbx": [
+  "team",
+  "a718e133326a63ca525d646b3b255e32e227708586921eec1b866076f8ffa21f"
+ ],
+ "Assets/DigiPhant/Resources/Friends/GhostFriend/GhostFriend_Flame.asset": [
+  "team",
+  "38a02e401a7e1a46cf20168e7a2e837e9d38a650fbf205246c4723a4737cc945"
+ ],
+ "Assets/DigiPhant/Resources/Friends/XiaoMeiQiu/XiaoMeiQiu.fbx": [
+  "team",
+  "9fdf68fd8b008dbebe9b43e5eed2fe124c167549a7e4f93626ea4fe8e6540cdf"
+ ],
+ "Assets/DigiPhant/Resources/GestureBook/Book.png": [
+  "team",
+  "a282f14df76b39645e7867997ad74b4a257bbc2ed8dab6ade669156e82b490bf"
+ ],
+ "Assets/DigiPhant/Resources/GestureBook/Digit1.png": [
+  "team",
+  "96cc18363ec2177ec0bd4039dd15b4ebd69e4c8d1114cfa1cbc06c07c949eaca"
+ ],
+ "Assets/DigiPhant/Resources/GestureBook/Digit2.png": [
+  "team",
+  "c6414df2ddfd72b7899049144d8fb4bc7f0011799804d3a02ccdcd7c2d294777"
+ ],
+ "Assets/DigiPhant/Resources/GestureBook/Digit3.png": [
+  "team",
+  "4452150eeeb6e08bb15855f07a8cb1ec06bdf8396aab970b082b10d902f57536"
+ ],
+ "Assets/DigiPhant/Resources/GestureBook/Digit4.png": [
+  "team",
+  "fde3018a640b3bdda73c4b23846bcd9ed2ea73cb1ab6c85f4b3f3ad30fbe8b56"
+ ],
+ "Assets/DigiPhant/Resources/GestureBook/OK.png": [
+  "team",
+  "66e6d8e45ce9e4a07f059f7114702f18dacbf9478e47b125d5c7c265e6de2211"
+ ],
+ "Assets/DigiPhant/Resources/GestureBook/Thumb.png": [
+  "team",
+  "8853dd87f4c1b5ea043692065a83b3f6def5692b3181a0331251bbd612614910"
+ ],
+ "Assets/DigiPhant/Resources/RoyalRiderSeatContact.bytes": [
+  "team",
+  "d0b3fa4f283432b102dbb7bd4e6b87a6b207e3239743190af5ad0e320255a496"
+ ],
+ "Assets/DigiPhant/Resources/SpiritGirl/SpiritGirl.fbx": [
+  "team",
+  "7f1da392bc30db3846f428f65134b6b56a12c6d84436e75eeccebdccd903bc7a"
+ ],
+ "Assets/DigiPhant/Resources/SpiritGirl/SpiritGirl.prefab": [
+  "team",
+  "d12dd32dadafa4b4a4ffe830f5c97d733a41bccd2136921e0acea29d1aab009e"
+ ],
+ "Assets/DigiPhant/Resources/StartScreen/Backdrop.png": [
+  "team",
+  "269a2c7215e3e22315f2b59b130fdcd4d0053bb785a284c9933b563baf09eb17"
+ ],
+ "Assets/DigiPhant/Resources/StartScreen/Title.png": [
+  "team",
+  "62425c489beb61990438e65e62628ba5d4a4dab70b6076822f825f226140630e"
+ ],
+ "Assets/DigiPhant/Resources/StartScreen/TitleBlur.png": [
+  "team",
+  "1a3048d334a407905a223707b74deea2b17ba4f8e19351a281deb99c28799e2c"
+ ],
+ "Assets/DigiPhant/Resources/StoryPortraits/Phanny.png": [
+  "team",
+  "67f8ed1c526d93651450e10f05364725ae12b7da1641a59817f13594edca1c7d"
+ ],
+ "Assets/DigiPhant/Resources/StoryPortraits/candle_big.png": [
+  "team",
+  "77b9f822ff2a0751f1ee2493f85cd4f8eb8412e9c9edf74856310087a5ca1e7c"
+ ],
+ "Assets/DigiPhant/Resources/StoryPortraits/candle_cute.png": [
+  "team",
+  "11a70a40ea5706c5dc3f1c6fb9295642bd0e0eb4d3cb8edbb9dde7a77301d263"
+ ],
+ "Assets/DigiPhant/Resources/StoryPortraits/coal_big.png": [
+  "team",
+  "0b40fcd447100fa9d64214c536747cc6968517e392c9647e1f510fffd525b220"
+ ],
+ "Assets/DigiPhant/Resources/StoryPortraits/coal_cute.png": [
+  "team",
+  "e1848076ed63d50a3b88e183266b8f723c946427e7b31971a208f2f88b3524e5"
+ ],
+ "Assets/DigiPhant/Resources/StoryPortraits/ghost_big.png": [
+  "team",
+  "3ad6e5022b1b587ec6359753582394ab18618de40453ae63ed37e0ce9e5fede2"
+ ],
+ "Assets/DigiPhant/Resources/StoryPortraits/ghost_cute.png": [
+  "team",
+  "7d0cf41855aba500c4628ee3a5df4ccc5b9445fa4725044b82a686f06be1f6aa"
+ ],
+ "Assets/DigiPhant/Resources/StoryPortraits/giant_big.png": [
+  "team",
+  "c26cf3a5717c57757e54d521e60f2336e40cbc3e0cdf1adeee847f46d9c81046"
+ ],
+ "Assets/DigiPhant/Resources/StoryPortraits/giant_cute.png": [
+  "team",
+  "e03699eb77668df5c90ee1d79e83413baa0a999e0900a91920399748002abd03"
+ ],
+ "Assets/DigiPhant/Resources/WaterShop/Buckets.fbx": [
+  "team",
+  "4af20483a65fa117c4e2cba75da0e8538ce6b6801e51882327ddef852298cee1"
+ ],
+ "Assets/DigiPhant/Resources/WaterShop/Shopfront.png": [
+  "team",
+  "219d10315ef30d904baddcd858cbba59a52259f0360ddf0d0fa739c11559ec84"
+ ],
+ "Assets/DigiPhant/RollerCoasterSeat/Six Seat Coaster Car.prefab": [
+  "team",
+  "fb34a83ef7e39213a0da30f34a9ddae8f6cc5d5c0a5a365a42dc18f4f6615182"
+ ],
+ "Assets/DigiPhant/WFT_Extracted/DigiPhant_Coach_Riders.prefab": [
+  "team",
+  "bbe16434146772903e83182ec8ce3c3744037ae481ae63157fd4be3d72683572"
+ ],
+ "Assets/DigiPhant/WinterCircusTrain/Winter Circus Train.fbx": [
+  "team",
+  "806140ce270c90760598a8fcf06601e43751e2f004d99caeeb44b663c6d41200"
+ ],
+ "Assets/Elephant/Animations/In-place/elephant@backward.fbx": [
+  "starter",
+  "0f53f62495b53367d1018357cbb77d872f7593ab3c06eb9927cce0cf9b53670e"
+ ],
+ "Assets/Elephant/Animations/In-place/elephant@run.fbx": [
+  "starter",
+  "a30048eca9a2a1fe2f39deab4a11e8db5f8fbb08f7841f79a63801fd65a261c8"
+ ],
+ "Assets/Elephant/Animations/In-place/elephant@runleft.fbx": [
+  "starter",
+  "72b3f33a7492cd285ee325e3b0d6c81446d6a0b5c4e12ff1499ec58017933c61"
+ ],
+ "Assets/Elephant/Animations/In-place/elephant@runright.fbx": [
+  "starter",
+  "35c8c7540a83219283365b43cffe75ef22503416527d8329f70c9401cb4152f9"
+ ],
+ "Assets/Elephant/Animations/In-place/elephant@swim.fbx": [
+  "starter",
+  "0f1518fa1e90c88aa376cd2af2da6aba358ee30fda5ce49ae92c30e6656cc10b"
+ ],
+ "Assets/Elephant/Animations/In-place/elephant@swimleft.fbx": [
+  "starter",
+  "8cccb15c3dd3573e54fb63cf8027276e91b2faa2997caaba6c20ef72b4ad386a"
+ ],
+ "Assets/Elephant/Animations/In-place/elephant@swimright.fbx": [
+  "starter",
+  "d27464507b7cd6432466e293d15fa295162450af64bea3e51e210080bad8b31d"
+ ],
+ "Assets/Elephant/Animations/In-place/elephant@walk.fbx": [
+  "starter",
+  "2415ff54a52ee7cd7c9b45f849c08009834a94bda1e3f2476195f85010bc5083"
+ ],
+ "Assets/Elephant/Animations/In-place/elephant@walkleft.fbx": [
+  "starter",
+  "4ef1ca847441d13dd4170e84b6160d8951797014ef9c0cfbf7410b57fae473c4"
+ ],
+ "Assets/Elephant/Animations/In-place/elephant@walkright.fbx": [
+  "starter",
+  "f6b0a9fec738276520fb86f4a69d5f7de75c556487f9ad5b89d9397f515b6ac7"
+ ],
+ "Assets/Elephant/Animations/elephant@attack.fbx": [
+  "starter",
+  "8b5a2676c456a750c8cc0ff1878b106bd4e4cd0f335aafb08d715fac5c26a8ff"
+ ],
+ "Assets/Elephant/Animations/elephant@backward.fbx": [
+  "starter",
+  "bb275cd8dd91b15ece62d2faa075d8a8399eeb0968c00b4bef56a0f7073abda5"
+ ],
+ "Assets/Elephant/Animations/elephant@die.fbx": [
+  "starter",
+  "ff72490b94f875918ba32eb6e74a0f2c028710f2a3439f5df32d09bcf0c3d583"
+ ],
+ "Assets/Elephant/Animations/elephant@drink.fbx": [
+  "starter",
+  "3ad47fb4142c667912bf1028364cfb6a30b9d56451b28360dffd7262bd64d309"
+ ],
+ "Assets/Elephant/Animations/elephant@eat.fbx": [
+  "starter",
+  "bbcd4ef1293f05cff292d7615b95a56be71db97fb662fb13277420264a790f5f"
+ ],
+ "Assets/Elephant/Animations/elephant@getup.fbx": [
+  "starter",
+  "9965f1e0845ae6db5d2722a6b8c10aebc37e91d14a2ae6d6662abbee06ca56b1"
+ ],
+ "Assets/Elephant/Animations/elephant@idle.fbx": [
+  "starter",
+  "d2751b9b55d61038a380072e851dcf80942bb2c3b8ef1175b60af99edc47a5a3"
+ ],
+ "Assets/Elephant/Animations/elephant@lay.fbx": [
+  "starter",
+  "be7d62d31b3022f4c8e82a8098c88f01d3239b7805381f261a0c5e339458acdb"
+ ],
+ "Assets/Elephant/Animations/elephant@run.fbx": [
+  "starter",
+  "56ee94ee0b209dfbb33b7d9c22ce036f1ad604de29ff9cee3cc72352617cd4ce"
+ ],
+ "Assets/Elephant/Animations/elephant@runleft.fbx": [
+  "starter",
+  "df438038cd11e5ef47734a8a9676336b63dae93eea8790995dc83bcfd3833f7a"
+ ],
+ "Assets/Elephant/Animations/elephant@runright.fbx": [
+  "starter",
+  "fa8e85f11ebea0d364e86d8fd9a255069af681ceb73ff9fa27ead1de4a7b52d3"
+ ],
+ "Assets/Elephant/Animations/elephant@sleep.fbx": [
+  "starter",
+  "23278d33a92ee8e162abf5e7c987ffcecaae2862c50f243d5c74f4f0d1f9e70e"
+ ],
+ "Assets/Elephant/Animations/elephant@swim.fbx": [
+  "starter",
+  "3c23867b5bfac5b68dc9cf8f6a945c29a78888081d96474928f5a7145e7d4e96"
+ ],
+ "Assets/Elephant/Animations/elephant@swimleft.fbx": [
+  "starter",
+  "234edccfd139a74a4a908f009c19bbf67646f5a8901baea47b498181bf7ad0c1"
+ ],
+ "Assets/Elephant/Animations/elephant@swimright.fbx": [
+  "starter",
+  "052b7dd4f0451840ff940024ddd97fc17bfa2d45470ac5d436d5ce1f3d37b6b8"
+ ],
+ "Assets/Elephant/Animations/elephant@trumpet.fbx": [
+  "starter",
+  "854f29c3e2794d1a4d18fea9806cb3e112f3970bb39b645007b3f502ee9a3358"
+ ],
+ "Assets/Elephant/Animations/elephant@turnleft.fbx": [
+  "starter",
+  "9771010caf162db15d50d945886d36545a8eb8fff75659ee8b0d4d51b867d3dd"
+ ],
+ "Assets/Elephant/Animations/elephant@turnright.fbx": [
+  "starter",
+  "78e754b9b88d69ee2a02990aa4fd6e1bad7935e01e71ca206467877f65a20063"
+ ],
+ "Assets/Elephant/Animations/elephant@walk.fbx": [
+  "starter",
+  "5281999938e16b68db7d91b3aa5dcc7d09440615adb49d8ea97c512ad5c4a373"
+ ],
+ "Assets/Elephant/Animations/elephant@walkleft.fbx": [
+  "starter",
+  "9b7aa0636e43f4dfe8eb700b22a2a80d23daca0b0ab339dec41895ae1a04bdb1"
+ ],
+ "Assets/Elephant/Animations/elephant@walkright.fbx": [
+  "starter",
+  "673aa5baa38b2d995f4c4932134efb06c2d26b43924310847ce7b433c99c9558"
+ ],
+ "Assets/Elephant/Elephant.controller": [
+  "starter",
+  "e31cce39ab3384774b69e1eca8104a56ddc2f4388d5451d4610265498854d1c0"
+ ],
+ "Assets/Elephant/Elephant_readme.txt": [
+  "starter",
+  "0f0b2057600340e640f8e4e15688d2a381fafeb632081ea184a124c91c8cb1c4"
+ ],
+ "Assets/Elephant/Materials/M_Elephant.mat": [
+  "starter",
+  "1cd184f4d98411a772c7d79cfbe4cc1794c059697db0e0ed0eb5eac0cdd2f427"
+ ],
+ "Assets/Elephant/Materials/Matte-Shadow.mat": [
+  "starter",
+  "5a37c3efde20108a991707922096455bdbed372e4c31920dda021b6c9170fc70"
+ ],
+ "Assets/Elephant/Materials/Skybox.mat": [
+  "starter",
+  "c388ef94e5ae0de8755e4c13f673f647c9fa5925ad1a2d7e9840fd42159b0bce"
+ ],
+ "Assets/Elephant/Prefabs/Elephant.prefab": [
+  "starter",
+  "77d81e5b1673719c85569b8fc0d7f3a8171ef761b06205f47a73a1c14b0624fd"
+ ],
+ "Assets/Elephant/Scripts/Elephant.cs": [
+  "starter",
+  "fc5cd0b7c26ecc78afcbb1af8389a2905390f4c988e1446aad147c7fb7b58887"
+ ],
+ "Assets/Elephant/Scripts/ElephantCamera.cs": [
+  "starter",
+  "19048182631836f9abc999b00965ff18e2faf7b2f5d2c595d7668356ab33de54"
+ ],
+ "Assets/Elephant/Textures/Elephant_D.png": [
+  "starter",
+  "3ab3b879b04ead10f85875457414294766aff89fd0891bdf6783f6f92174850e"
+ ],
+ "Assets/Elephant/Textures/Elephant_N.png": [
+  "starter",
+  "13d67c54314e33cdf9736db32272021cf0265b41962f82e39ffd6a814b4ef029"
+ ],
+ "Assets/Elephant/UniversalRenderPipelineAsset.asset": [
+  "starter",
+  "6010f6d103fd542842e170ac4f9434e1853bcf75e11e739595cd314e32b668ec"
+ ],
+ "Assets/Elephant/UniversalRenderPipelineAsset_Renderer.asset": [
+  "starter",
+  "37dc036c7fda2d6d7be49a5545da7aa164d5f9adcfc7a959e1e0922acac5010d"
+ ],
+ "Assets/Resources/Fantail/ApricotFantail.fbx": [
+  "team",
+  "0387df7246a6704164f641e03b62d988d33fe60e403c26768a3ae0f5ecdc9c90"
+ ],
+ "Assets/Resources/Fantail/Pigment.png": [
+  "team",
+  "68d116c29d2a7065151b15f9fac2addf1bc41b9fd88417ff12c023dd041f8001"
+ ],
+ "Assets/Resources/PalaceHalt/Station.asset": [
+  "team",
+  "a05718a5a2baa82c88f16cbba9917668233ef33b3e934bf90a0a7d4cb0c64a63"
+ ],
+ "Assets/RoyalRider_Modeling/Characters/CastleGiftMachine/Finish0.png": [
+  "team",
+  "d7360b152fd62d0b5898003287b87ff613a02c0bc1805331d85865a33dd9bc26"
+ ],
+ "Assets/RoyalRider_Modeling/Characters/CastleGiftMachine/Finish1.png": [
+  "team",
+  "40f64a7e54a639b23c3c43bc3a9b1295581b242db0f872f94e591a9258bc773b"
+ ],
+ "Assets/RoyalRider_Modeling/Characters/CastleGiftMachine/Gift1.png": [
+  "team",
+  "8051dda58c21f86885f259803ed6dbd74393dd2815536b165cbd0fa0bcbaa83b"
+ ],
+ "Assets/RoyalRider_Modeling/Characters/CastleGiftMachine/Gift2.png": [
+  "team",
+  "934a912705b15199c28dffa85269d986b34fcb3170df9600d0cb76c69905e75d"
+ ],
+ "Assets/RoyalRider_Modeling/Characters/CastleGiftMachine/Gift3.png": [
+  "team",
+  "b30c872ba09c85617b3cc1f52592a8178de40f74902b61955c0642fe88287b12"
+ ],
+ "Assets/RoyalRider_Modeling/Characters/CastleGiftMachine/Gift4.png": [
+  "team",
+  "2d6e1f908eec48eefcbf9b3989455bb99edb257b42b95e3ddf323bd4b6909071"
+ ],
+ "Assets/RoyalRider_Modeling/Characters/CastleGiftMachine/Gift5.png": [
+  "team",
+  "232972e70749ec3e59392153445ae17df4c22e789bc56cfd15dce2d8609623ae"
+ ],
+ "Assets/RoyalRider_Modeling/Characters/CastleGiftMachine/Gift6.png": [
+  "team",
+  "9294778e4c3e943f87b2933c85bba2577915c3f6f4ee379ec52ac803e0afe6e9"
+ ],
+ "Assets/RoyalRider_Modeling/Characters/CastleGiftMachine/GiftMachineMaterials.asset": [
+  "team",
+  "663f8926cc73fc0c4172878fc96e7a597537047cb64b9b604cd27b1976845330"
+ ],
+ "Assets/RoyalRider_Modeling/Characters/CastleGiftMachine/Phanny Retro Gift Machine.prefab": [
+  "team",
+  "c1a5cb2edde668dcbb1b4904817dd65bff25a015cfa72f7f2b5d6f4d630ca267"
+ ],
+ "Assets/RoyalRider_Modeling/Characters/PhannyPlushStanding.fbx": [
+  "team",
+  "9fcda794fdcb412d3549c7f2455ab965d1146d091ce9b878e5f027d419601122"
+ ],
+ "Assets/RoyalRider_Modeling/Characters/StandingElephant.fbx": [
+  "team",
+  "0dd3e0f6c019a44fe78263ff15d087d35d5eb16662d041f8d1fa5fe057a24bbb"
+ ],
+ "Assets/RoyalRider_Modeling/Characters/Walkers/Resources/CompanionWalks/candle.fbx": [
+  "team",
+  "4ff3562f16c12721a84abd346d355ac8a314efb04e68da80aa171bbf3f7b4529"
+ ],
+ "Assets/RoyalRider_Modeling/Characters/Walkers/Resources/CompanionWalks/coal.fbx": [
+  "team",
+  "f7da71b93d1cd1bbc18d940d6dc374ae0e0289e742c1fbe6b38c3ffd5ca6b3f8"
+ ],
+ "Assets/RoyalRider_Modeling/Characters/Walkers/Resources/CompanionWalks/ghost.fbx": [
+  "team",
+  "e5116b45d000da448e30be15c9a13e0ddceba3de011637ed113fcd2a5c02d04c"
+ ],
+ "Assets/RoyalRider_Modeling/Characters/Walkers/Resources/CompanionWalks/giant.fbx": [
+  "team",
+  "eb103a7b512b8450ae05560a5c2a204bfd9fbdd47d27985ba33059c4fdf34f90"
+ ],
+ "Assets/RoyalRider_Modeling/Characters/Walkers/Resources/CompanionWalks/giraffe3.fbx": [
+  "team",
+  "f2d90c925fea7160e6d3e75b635e8dcdba990ddc638c24be7d0d9f18ae32e86c"
+ ],
+ "Assets/RoyalRider_Modeling/Characters/Walkers/Resources/CompanionWalks/giraffe6.fbx": [
+  "team",
+  "04016f7c0a1afd4cf84469f07b673c620de3f193e637d78f221f11021afdd452"
+ ],
+ "Assets/RoyalRider_Modeling/Models/WaterVendingMachines.fbx": [
+  "team",
+  "42cbd4c63612bda3b72b3fbed45f578d03efe009529a2884340c91919f2c84b2"
+ ],
+ "Assets/RoyalRider_Modeling/Resources/RRM_Fonts/CormorantGaramond-Bold.ttf": [
+  "team",
+  "2affa52877a093936d088a97ee27a8a4a01c14e665ded908b0742464977efd26"
+ ],
+ "Assets/RoyalRider_Modeling/Resources/RRM_Fonts/CormorantGaramond-Medium.ttf": [
+  "team",
+  "323dc9f7970b8d89326f57c007f1420e681ad4ef3990569e947af607c4cdafe0"
+ ],
+ "Assets/RoyalRider_Modeling/Resources/RRM_Fonts/NotoSerifSC-Medium-GB2312.ttf": [
+  "team",
+  "d907d02cd3acc356d78e4d4b21c1e67930de315200efbedb21b8e2506a999021"
+ ],
+ "Assets/RoyalRider_Modeling/Resources/RRM_Fonts/Silkscreen-Regular.ttf": [
+  "team",
+  "c845473330b94c2079ce9af01c51ac8ba2d99c24f4d14c039843bbb8e642ebd8"
+ ],
+ "Assets/StreamingAssets/PalaceMorning.mp4": [
+  "team",
+  "b8a70a041f72cca5ab0d059f42709d9e45d55085b209d6ec676d8412169defbf"
+ ],
+ "Assets/StreamingAssets/PalaceStairDescent.mp4": [
+  "team",
+  "e4f3811e0beee1ae74f6a78dfd089b5a04b8b24a71a78900876c820517407ef9"
+ ],
+ "Assets/TutorialInfo/Icons/URP.png": [
+  "team",
+  "1d17a9ff3537859abe2c008603d29d90cf43191ae77aa386167cc65e53ba03d9"
+ ],
+ "Assets/WinterFairyTale/ExternalModels/CandleFriend.fbx": [
+  "team",
+  "0128949773038663e0287262f59cbdb1118ce9d71095e2112c78f407c6d37040"
+ ],
+ "Assets/WinterFairyTale/ExternalModels/SnowRidge/firs.wftm": [
+  "team",
+  "b4d849a3fae9f27720f80470efb6e23c9823865339302b75e089e475acce328b"
+ ],
+ "Assets/WinterFairyTale/ExternalModels/SnowRidge/grass.wftm": [
+  "team",
+  "bea2f681c5e70bc037be484aa523504b30e84e8c705a8e8fd840077b27b5dcd2"
+ ],
+ "Assets/WinterFairyTale/ExternalModels/SnowRidge/hoarfrost.wftm": [
+  "team",
+  "6e9ef0d473cb45d08c6765aaed302bc11b8b9a5f75b4b256a96a4741b43c6bd0"
+ ],
+ "Assets/WinterFairyTale/ExternalModels/SnowRidge/lake_color.png": [
+  "team",
+  "feffbbada0c099bfe96fbf489689e19779c0f1fc69983c4ead1f51726fc28cee"
+ ],
+ "Assets/WinterFairyTale/ExternalModels/SnowRidge/ridge.wftm": [
+  "team",
+  "802f37ae3d68a3049923775b593ad37ed9f4f8380576cd79bf2979c7a255f1e1"
+ ],
+ "Assets/WinterFairyTale/ExternalModels/SnowRidge/terrain_color.png": [
+  "team",
+  "30d162b25468705b56ea5dacc0c4feba4aea72603c42eae7b5563b91874f6425"
+ ],
+ "Assets/WinterFairyTale/ExternalModels/XiaoMeiQiu.fbx": [
+  "team",
+  "9fdf68fd8b008dbebe9b43e5eed2fe124c167549a7e4f93626ea4fe8e6540cdf"
+ ],
+ "Assets/WinterFairyTale/ExternalModels/castle.fbx": [
+  "team",
+  "f190c1d2fd42ef4733be399db0f2cb5547cac2dd7291d58ed7d0c08a72030d4b"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/ArchBridge.asset": [
+  "team",
+  "3c023221fd1a5ef421635a73ba62cd441480c16a93ac9ee51a3af4d41c6fb154"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Boss_candle_FriendFlame.asset": [
+  "team",
+  "ba4a9a52b40959f7da5c5c125b3fca7097669513251239a5b141dce92391d582"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Boss_candle_Stump.asset": [
+  "team",
+  "030a107252078c55364de05765428296545848546fcf6e50f5a13d304fb6fa84"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Boss_coal_CheekL.asset": [
+  "team",
+  "a52cf0d8bad4a70c90d3e0ba595ca0ac8e8a91a68911744f95d2fc0a3ea0083e"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Boss_coal_Core.asset": [
+  "team",
+  "3cb505d2ba22595c59bf6700c2a253b6ae27b6fc04c74bdc60e88dd9fb07515c"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Boss_coal_Cute_HeadPuff.asset": [
+  "team",
+  "e3c12eeeb8db9c5bb811396c4750e74b21f229ca6c1ba73bd3276cc04dd63fbb"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Boss_coal_Cute_Lower.asset": [
+  "team",
+  "ccbfbf730540cfe8a2327f3abaa615fdce8e25ac608136ddb6f1828fd8a245be"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Boss_coal_PuffBack.asset": [
+  "team",
+  "0d6ae5ed6a8257915e4c4273722e87b46ab63deefdeccf19333d3fa71572b497"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Boss_coal_PuffJowlR.asset": [
+  "team",
+  "9ea704a8919f732f86085ceb32644300b73e6a86cebdde20bad3a9e22f0966df"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Boss_coal_PuffSideL.asset": [
+  "team",
+  "a1b12c333f55dcf90a1b394a10ed012fcba3a8d24a7f07e8e4b52a66f77cd5d6"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Boss_coal_PuffSideR.asset": [
+  "team",
+  "7808e46099aeb4e3f8c40b2dba136bf9ea7f7c2ee01058c304ffdb16f86c6bdd"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Boss_coal_PuffTempleR.asset": [
+  "team",
+  "d5cfa89233956a378cd876c63a0a2ed3912de3b76640a48dd18e3b41b9a7cf85"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Boss_coal_PuffTop.asset": [
+  "team",
+  "09b154e860b8c8e92dcecd25ff6f1471c066a68aa45cea69a8feb82782f7db33"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Boss_coal_PuffUpL.asset": [
+  "team",
+  "fc75cef4e2e19bc4f395a875e0a2811cbe2163c061cb6d1f5873c3e32d15816f"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Boss_coal_PuffUpR.asset": [
+  "team",
+  "7fcf73d9d92e7bc43e71716ea3b99de97815182a1bfd1136958ec3f01e61f23c"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Boss_ghost_Fire_Feet.asset": [
+  "team",
+  "2f968f0756343fb2a7a739c7b84bb0b5cd89f220f4cb5af34e028a9b10e3b5aa"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Boss_ghost_Head.asset": [
+  "team",
+  "98c449c76cb7fb617d76b7364397ded36f2d9fa03a577561e72e428ef5640f62"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Boss_ghost_Torso.asset": [
+  "team",
+  "7f931528ced7fbf06bd6efd6a7f373878228df819e3c99b205778cc1ae2ddd0e"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Boss_giant_Legs.asset": [
+  "team",
+  "4232722ca01528a387de4fa1ec53e095d56ff699eb224b5952ca5c870088c705"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Castle_Base.asset": [
+  "team",
+  "20e3fdf6e092740594be4a86879087e391ad58e85bffda8e7a4b0709e618c14a"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Castle_BirthdayCake_LOD0.asset": [
+  "team",
+  "3a8866884210cb81880c044ea518f05e472ff32cdfc06cfbfb9408e1f004a280"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Castle_Crystal_Main.asset": [
+  "team",
+  "c15b1c1932f7d9b9fcba3522d3aea54c04308a927332fabd4a0b57fb8d54a614"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Castle_Crystal_Mint.asset": [
+  "team",
+  "33d8a2bb656d19dd2e56868ef333a77f7a4b886688fcb56b9534fb17266bac44"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Castle_Crystal_Side.asset": [
+  "team",
+  "26fd30e22fd2a42ad60224b4256eb10c8663646bf459940195d1de9edb34f511"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Castle_Gate.asset": [
+  "team",
+  "59e1da59a0d92ddcc4ec28bc1e397ff5714a39db8c0f05246cd0156a55b36c8d"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Castle_PartyCandleFlame.asset": [
+  "team",
+  "f00d8c120ea48b5e2a87825b0aa8ca3346018fe143dd5390c4cd68daa73ffee2"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Castle_PartyHall.asset": [
+  "team",
+  "670d937eeb6ed7b2d5f3681a2db47d29619507ab1225a52b08dc010c2853a0a5"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Castle_PartyProps_LOD0.asset": [
+  "team",
+  "c1f4fdf9c9e00cb2ee41e1fb18bb8f991ba034e82ad4322515ffcbf0efdecd09"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Castle_PartyWishOrbs.asset": [
+  "team",
+  "ab0e9a8aed20fa7f6d393ca2bb9ca771572cfa025475461ca03fb2f2d7ccba9e"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Castle_StringLights.asset": [
+  "team",
+  "9479665a6d95be405b436189491eabdbbdff8d0704b9396fedf25299f5ad280b"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Castle_Tower_Dome.asset": [
+  "team",
+  "976394b3fcb383f72e6108a434e2c133f4b985ef96f87089614a7bec7c106720"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Castle_Tower_Mid.asset": [
+  "team",
+  "51c5f8a0e94d0e9ced01ec2e967f303dae2b298dd2e12cc0e16a86a1d9f2e1c5"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Castle_Tower_Slim.asset": [
+  "team",
+  "d00f748afd08e8a9254863735b6b2a1126eda539b6afcd6dea3f8efce5f6bc4e"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Castle_Tower_Tall.asset": [
+  "team",
+  "25dfba743f4ece4bb83cc3102d9acb9eb8471e2d8d2550f32c080fdff3d71350"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Castle_Tower_Turret.asset": [
+  "team",
+  "23f2442b0f48946696bd3896621578ce3fb2977f84484120a75a1d9e3b38e071"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Castle_Wall_36.asset": [
+  "team",
+  "299093fdaef6b935a4572f7d781b5267c4a3d02cb4e6c855a59b58082ac295f8"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/CircleCourtyard.asset": [
+  "team",
+  "1b7f3c6228386be419d6eda9935eb27bc7879bb64a150a53c46244b35c6a0ddc"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Coaster_Boss_2.asset": [
+  "team",
+  "e0d38c7de87c8c86ad9da24cbe387ddf615c18f5e73b76eb41568f638c1fb702"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Coaster_Boss_3.asset": [
+  "team",
+  "c09f549a29db6773f8621fc70c50c50d8445953236d86b9b0416420714edb51a"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Coaster_Boss_4.asset": [
+  "team",
+  "f5d1410431a9f417a26375fee10cfadec48a3f11603b130891a09ebea2154681"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Coaster_Boss_A.asset": [
+  "team",
+  "213da9404c8c1172d63d97785db63d254a839e1804307b11d3db0e651184bf59"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Coaster_Boss_B.asset": [
+  "team",
+  "537052b6be284f23a16071f92d977801f8ad772e420fa20afe1695aad7ddf9a2"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Coaster_Boss_C.asset": [
+  "team",
+  "abf26b2686e91acdadcd9725d444bae6c95c133a53eec2b0265197db7560ee3e"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Coaster_Boss_D.asset": [
+  "team",
+  "75e7c6ee470263b42b761c7a2dbb3b993037e342e29a3c2d04c2ff5022ec88d9"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Coaster_Station_House.asset": [
+  "team",
+  "5a242d27d6884ba4a3c6386b8c6fae6b0f8b01c8b9588e077c19aaebae324430"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Coaster_Supports_00.asset": [
+  "team",
+  "569acb9dfb7adb0e778fb20e31ad8084704a4b47a9c4700d7378f77a8453c524"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Coaster_Supports_01.asset": [
+  "team",
+  "d4c53b247625d2a685c8d4292a09d7a4bde62e18bfa4a525547b02210adb67d1"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Coaster_Supports_02.asset": [
+  "team",
+  "4516ef44afdd12b0a34a6e7437cb0013bc3156e313b671fa646a1f8b130b3030"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Coaster_Supports_03.asset": [
+  "team",
+  "3e70b2b7ba08ed6d309c277becdd9a1cbf7ab69f2202b3316266ac5f22fd5a3b"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Coaster_Supports_04.asset": [
+  "team",
+  "c0b512ab402d4be427c9fbbd490baf505b4d24b929545dfc065ba497dc8a1cad"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Coaster_Supports_05.asset": [
+  "team",
+  "5a0fb7757b073ab8532bf92d55711020f71ebf66b8ad4d8dce14b4242deaec7e"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Coaster_Supports_06.asset": [
+  "team",
+  "82f36fe09df43e0bcbf60a2f75be3556722270d06460693f9ad9e09ab1ab027b"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Coaster_Supports_07.asset": [
+  "team",
+  "bbec0289962bb41c77ec03c8faff611a211382ac49c38978efe7a936e554bf81"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Coaster_Track_00.asset": [
+  "team",
+  "1a5ff041051511183bef9060ee42b116aa77709ed5c2c57b71ddb1b0e9ce1cfb"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Coaster_Track_01.asset": [
+  "team",
+  "ee52f281457661380c5ccd1cae1ca17def0fed54ee181c1b0563aabd504bdfaa"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Coaster_Track_02.asset": [
+  "team",
+  "ef13d63caa2cf1ea612e44aa848e4517b48a894c082693627f261bca4d71ed3c"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Coaster_Track_03.asset": [
+  "team",
+  "cd8429e01a4c0e6ecac39f0ef7cbe70acb82276e6077f0fa79795e62678ae15e"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Coaster_Track_04.asset": [
+  "team",
+  "3f4ff1012473f5490e41c5585fada8988977c19613df57606ad2b0f1ebd19a7e"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Coaster_Track_05.asset": [
+  "team",
+  "843f1e542e0a401bf85f107b2b8e3023e1ad20aa5b0623a00035704fe3cf7016"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Coaster_Track_06.asset": [
+  "team",
+  "9a9108da691f7421b43bdc290216bb68cd01a8f7f8bd9b790d702930f5b0292e"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Coaster_Track_07.asset": [
+  "team",
+  "7abaa6fe1b39900df3ba6393352e3d4f96542393fe4d8a435cd2177336372799"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Courtyard_StringLights.asset": [
+  "team",
+  "ac645f81c9ab55fcf022fd4bc02c8fe563378201ca3b5e397fcd84db121765a7"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Dream_FloatingPearls.asset": [
+  "team",
+  "51203b57dfd711c0cfc3a8b9dbb1a5297d814c84221c3a4d6f5eac2f0786e42f"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/EntranceArch.asset": [
+  "team",
+  "14a047d076a47c9538f7f9de37b0dd2b2142b0b1318881c7a509558ab8d2946d"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/GardenStatue.asset": [
+  "team",
+  "b3068090a09d841a45e8f70dc7eaac0f263c7afb6fd42af3ea2b4cca62ac49d0"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Ground_SnowTerrain.asset": [
+  "team",
+  "82d298c6bd993df2a3e3540a83997ea39165adfcb52b2e371206b90a03be6e03"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Mountain_A.asset": [
+  "team",
+  "ce4845a75ca551a5c7f32304117e08e0eef916c74261fc3e167949e0b09e9627"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Mountain_B.asset": [
+  "team",
+  "bce7173152f7b8b6efb0b334ca70ebf0fcb6bd32d46939ca112b9a8e72008f35"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Mountain_C.asset": [
+  "team",
+  "e09a036ce4bcb0dbcd160cc7a07d53155a396a21905d638c522f21419fb39c2e"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Mountain_D.asset": [
+  "team",
+  "500adb7aa663cbe1817e4f3e4314084924e427d356857770fbe90fd01c78a9a6"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/PalaceHouse.asset": [
+  "team",
+  "7a88284ff7a3cbb33e421830143b689ec9399e9139a3db3d95708f041fe0eb40"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/PalaceHouse_Interior_LOD0.asset": [
+  "team",
+  "f0774ca1107331339b6af6e5b8a00eb6903371938ce2ce4f194ea303b2bad69d"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Pine_Frost_LOD0.asset": [
+  "team",
+  "6bee70c42acc7292469a128755a696607c1b4b5c2aff22e92ab9f78c917fe9c0"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Pine_Pink_LOD0.asset": [
+  "team",
+  "4a3fe383a3b3084f7b798d22ddc32669c9030614f03d7e104f7b7625e0249493"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Pine_Slender_LOD0.asset": [
+  "team",
+  "57eb5159e82dd0435d26f85e47e90b411c5402bbb97583a975d6495deea34b9a"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Pine_Tall_LOD0.asset": [
+  "team",
+  "8384f8cf2ffffe40c70aed4903e986f855a13e1d8db2e328040ad683661de2b0"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/PlazaPlatform.asset": [
+  "team",
+  "9cdb74ba8975824797d6aa626900dc6be7dfae988240f40186fb58679a32164c"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Tree_Golden_LOD0.asset": [
+  "team",
+  "f8c1c42493ff1f317d0226b595092ce1d1acaeedba44b9db7297527d2c4349fb"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Tree_Lavender_LOD0.asset": [
+  "team",
+  "b0904d9c5de7f6d5607a9803a02bcc45cfa7715912f07f2477650ee5c04f6d0d"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Tree_PinkSmall_LOD0.asset": [
+  "team",
+  "731bee62d16781f4352ddbfd5968f17b95a3ea3337debe7c7e3c598f4b2f5c80"
+ ],
+ "Assets/WinterFairyTale/Generated/Meshes/Tree_Pink_LOD0.asset": [
+  "team",
+  "a94768876072e8ee7d10441df2ee40f572720371e24cc3539627cde3c26c62f7"
+ ],
+ "Assets/WinterFairyTale/Generated/Prefabs/Bosses/Boss_candle.prefab": [
+  "team",
+  "a4ec781d2f2c3a58cd3b47354a6d58c9fd58e38735ffb3b3a0d89d2fba6927b9"
+ ],
+ "Assets/WinterFairyTale/Generated/Prefabs/Bosses/Boss_coal.prefab": [
+  "team",
+  "aac68d11448fedc2d73d38437091fb99f296b43ccc75926198b4e325b56b9d88"
+ ],
+ "Assets/WinterFairyTale/Generated/Prefabs/Bosses/Boss_ghost.prefab": [
+  "team",
+  "355a834abbbcb176eab9c27648d44515838d03e9116e257c6f289c29f88cd031"
+ ],
+ "Assets/WinterFairyTale/Generated/Prefabs/Bosses/Boss_giant.prefab": [
+  "team",
+  "0b661ee224cf5b8418615dc09313d6463f6c20e1b15f1cdc9a5b3d8486ef9131"
+ ],
+ "Assets/WinterFairyTale/Generated/Prefabs/Castle/FairyCastle.prefab": [
+  "team",
+  "77d1de6d23ae529ac88ea7d8b514dd79ab83afb29250f26acd7192895a7a4f8c"
+ ],
+ "Assets/WinterFairyTale/Generated/Textures/LakeReflection.exr": [
+  "team",
+  "15b6efc7fb3f7364f6147dd1689b2963ffd0854ec46138420acba4c9117b4bf8"
+ ],
+ "Assets/WinterFairyTale/Generated/Textures/T_Bubble.png": [
+  "team",
+  "7a08130c63ded083de25e80f3b7a5a77e019af53ea204ee42ffaa05ea1825dca"
+ ],
+ "Assets/WinterFairyTale/Generated/Textures/T_CloudPuff.png": [
+  "team",
+  "683f1ac52793698b02b02d555eb660222322c1214f7cecb7e8697b21c94b355f"
+ ],
+ "Assets/WinterFairyTale/Generated/Textures/T_MistPuff.png": [
+  "team",
+  "4324e9a9307313613299a7dcb2082ec06aa48257a28a86c2611a3e867c32d62b"
+ ],
+ "Assets/WinterFairyTale/Generated/Textures/T_SoftDot.png": [
+  "team",
+  "1f993e692b3862a16a72e02d0190bb1cb8fe59db590610f173b38ec57a52b601"
+ ],
+ "Assets/WinterFairyTale/Generated/Textures/T_Sparkle.png": [
+  "team",
+  "69d77fcbfdee4d597f1a257a201f422fe2aeefb2b07e819995b4f24edd69f28c"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/ArchBridge.asset": [
+  "team",
+  "3c023221fd1a5ef421635a73ba62cd441480c16a93ac9ee51a3af4d41c6fb154"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Boss_candle_FriendFlame.asset": [
+  "team",
+  "ba4a9a52b40959f7da5c5c125b3fca7097669513251239a5b141dce92391d582"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Boss_candle_Stump.asset": [
+  "team",
+  "030a107252078c55364de05765428296545848546fcf6e50f5a13d304fb6fa84"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Boss_coal_CheekL.asset": [
+  "team",
+  "a52cf0d8bad4a70c90d3e0ba595ca0ac8e8a91a68911744f95d2fc0a3ea0083e"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Boss_coal_Core.asset": [
+  "team",
+  "3cb505d2ba22595c59bf6700c2a253b6ae27b6fc04c74bdc60e88dd9fb07515c"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Boss_coal_PuffBack.asset": [
+  "team",
+  "0d6ae5ed6a8257915e4c4273722e87b46ab63deefdeccf19333d3fa71572b497"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Boss_coal_PuffJowlR.asset": [
+  "team",
+  "9ea704a8919f732f86085ceb32644300b73e6a86cebdde20bad3a9e22f0966df"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Boss_coal_PuffSideL.asset": [
+  "team",
+  "a1b12c333f55dcf90a1b394a10ed012fcba3a8d24a7f07e8e4b52a66f77cd5d6"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Boss_coal_PuffSideR.asset": [
+  "team",
+  "7808e46099aeb4e3f8c40b2dba136bf9ea7f7c2ee01058c304ffdb16f86c6bdd"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Boss_coal_PuffTempleR.asset": [
+  "team",
+  "d5cfa89233956a378cd876c63a0a2ed3912de3b76640a48dd18e3b41b9a7cf85"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Boss_coal_PuffTop.asset": [
+  "team",
+  "09b154e860b8c8e92dcecd25ff6f1471c066a68aa45cea69a8feb82782f7db33"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Boss_coal_PuffUpL.asset": [
+  "team",
+  "fc75cef4e2e19bc4f395a875e0a2811cbe2163c061cb6d1f5873c3e32d15816f"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Boss_coal_PuffUpR.asset": [
+  "team",
+  "7fcf73d9d92e7bc43e71716ea3b99de97815182a1bfd1136958ec3f01e61f23c"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Boss_ghost_Fire_Feet.asset": [
+  "team",
+  "2f968f0756343fb2a7a739c7b84bb0b5cd89f220f4cb5af34e028a9b10e3b5aa"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Boss_ghost_Head.asset": [
+  "team",
+  "98c449c76cb7fb617d76b7364397ded36f2d9fa03a577561e72e428ef5640f62"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Boss_ghost_Torso.asset": [
+  "team",
+  "7f931528ced7fbf06bd6efd6a7f373878228df819e3c99b205778cc1ae2ddd0e"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Boss_giant_Legs.asset": [
+  "team",
+  "4232722ca01528a387de4fa1ec53e095d56ff699eb224b5952ca5c870088c705"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Castle_Base.asset": [
+  "team",
+  "20e3fdf6e092740594be4a86879087e391ad58e85bffda8e7a4b0709e618c14a"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Castle_BirthdayCake_LOD0.asset": [
+  "team",
+  "208cfeeb357194a96365538b3b75e94a3d6a2438a414918e011c768422cb78df"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Castle_Crystal_Main.asset": [
+  "team",
+  "862184e3343c51fa62970c5fe4bd3e4fc284ce94e24eec818852a8a7cfed0449"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Castle_Crystal_Mint.asset": [
+  "team",
+  "33d8a2bb656d19dd2e56868ef333a77f7a4b886688fcb56b9534fb17266bac44"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Castle_Crystal_Side.asset": [
+  "team",
+  "26fd30e22fd2a42ad60224b4256eb10c8663646bf459940195d1de9edb34f511"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Castle_Gate.asset": [
+  "team",
+  "59e1da59a0d92ddcc4ec28bc1e397ff5714a39db8c0f05246cd0156a55b36c8d"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Castle_PartyCandleFlame_candle.asset": [
+  "team",
+  "ae79edaa07e029c95c035991fc073ca45eae82751e2fabeb8eda9b846b66a2ec"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Castle_PartyCandleFlame_coal.asset": [
+  "team",
+  "8ff26788d780881cf89cdbf7854cc83f13aed5ab47da89e6935be5ff62d65b37"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Castle_PartyCandleFlame_ghost.asset": [
+  "team",
+  "05ccc19dbae6f0f3b2b497413c44baef378d6a45cacbe38fbb0f16f9d8fe7d6a"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Castle_PartyCandleFlame_giant.asset": [
+  "team",
+  "8006fb62f6c3b940452d6f03f888f9de292e2913c47e0576706ec2d9c2c92f21"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Castle_PartyHall.asset": [
+  "team",
+  "6b28fca99ba8556dc918ed119b63049a3fed00b58c290a213f4bf58ac4e2845f"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Castle_PartyProps_LOD0.asset": [
+  "team",
+  "ec92cb294505ec8eb27cbf517cc48e3f66ad4ee720f18b999e9c7ee9206e029e"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Castle_PartyWishOrbs.asset": [
+  "team",
+  "ab0e9a8aed20fa7f6d393ca2bb9ca771572cfa025475461ca03fb2f2d7ccba9e"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Castle_StringLights.asset": [
+  "team",
+  "3ff9a24d257f9be8270758a378cb4bb0f96fd285335737a2fdcd7f060467ccfb"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Castle_Tower_Dome.asset": [
+  "team",
+  "976394b3fcb383f72e6108a434e2c133f4b985ef96f87089614a7bec7c106720"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Castle_Tower_Mid.asset": [
+  "team",
+  "51c5f8a0e94d0e9ced01ec2e967f303dae2b298dd2e12cc0e16a86a1d9f2e1c5"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Castle_Tower_Slim.asset": [
+  "team",
+  "d00f748afd08e8a9254863735b6b2a1126eda539b6afcd6dea3f8efce5f6bc4e"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Castle_Tower_Tall.asset": [
+  "team",
+  "25dfba743f4ece4bb83cc3102d9acb9eb8471e2d8d2550f32c080fdff3d71350"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Castle_Tower_Turret.asset": [
+  "team",
+  "23f2442b0f48946696bd3896621578ce3fb2977f84484120a75a1d9e3b38e071"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Castle_Wall_36.asset": [
+  "team",
+  "299093fdaef6b935a4572f7d781b5267c4a3d02cb4e6c855a59b58082ac295f8"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/CircleCourtyard.asset": [
+  "team",
+  "1b7f3c6228386be419d6eda9935eb27bc7879bb64a150a53c46244b35c6a0ddc"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Coaster_Station_ForestPickup.asset": [
+  "team",
+  "56b3fd1529e2034cf93fda605ae4b94b4317a971a6d9a4c90372d684c929bfd7"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Coaster_Station_MistDrop.asset": [
+  "team",
+  "fbe7af200509d25f44c176de48720427ca1c7f13bda6157a73e2b1e0553c7cf1"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Coaster_Supports_01.asset": [
+  "team",
+  "45e72fb2c343afc1d626ebdc762702551934b442d036c1f5eccae68cf664e466"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Coaster_Supports_02.asset": [
+  "team",
+  "cfcc9d43805329763a0f01f8d2e3f54fd16c892f7d3f966733a4bba16c25349c"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Coaster_Supports_03.asset": [
+  "team",
+  "8b5ca66db1c2d3afdde605c2e53e791f724a8ae77ec0a49bafd287b00c7f054c"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Coaster_Supports_04.asset": [
+  "team",
+  "d69d26c1a7a92e572caef7b05cb4dac6505b0557080eb5795d610cfc53862505"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Coaster_Track_00.asset": [
+  "team",
+  "3deecffe1f2c75f768438ccfd84dc8856b7ea13e8433fd176243746b2711b8bb"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Coaster_Track_01.asset": [
+  "team",
+  "7c537a256d71eb437e4c4cb008a0a6bff3fd28edf419ea8ba0df2ac78b933a29"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Coaster_Track_02.asset": [
+  "team",
+  "b1d132f08f5b9e5c743209c4c508ce86a662db71e7f472bfcdf205d147faf7cf"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Coaster_Track_03.asset": [
+  "team",
+  "f3c4082573ed6c30d87bbbc482e3fc4c44e699c0cae53a555d51a9f06e932200"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Coaster_Track_04.asset": [
+  "team",
+  "53079854c24925841e184488f4f07415c18cad3d2c978f45e89d74a7bb6b7840"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Coaster_Track_05.asset": [
+  "team",
+  "e07d45e8983ef242e81b7992e69c57f433e45d7b6db2e478ec0eb453917a6753"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Coaster_Track_06.asset": [
+  "team",
+  "ee3f600bcef36f61291caa60c7882446f87a05c5e0d0dbea5d54f96e7d197430"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Coaster_Track_07.asset": [
+  "team",
+  "01b43852eaff74aedf2f7837ba06a46b6649c57509aee408c956873da829baf7"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Courtyard_StringLights.asset": [
+  "team",
+  "ac645f81c9ab55fcf022fd4bc02c8fe563378201ca3b5e397fcd84db121765a7"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Dream_FloatingPearls.asset": [
+  "team",
+  "f817593a2e7c1ed788aa4240dd7bf5918fb56be6626df44742921136cb0794f2"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/EntranceArch.asset": [
+  "team",
+  "14a047d076a47c9538f7f9de37b0dd2b2142b0b1318881c7a509558ab8d2946d"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/ForestLakeRide_SnowHills.asset": [
+  "team",
+  "253267054fa3ddc49bbc71e9dc6b7a7c6a4d6ca7626a14089ca7b38d8a7828e8"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/ForestLakeRide_Supports_01.asset": [
+  "team",
+  "7437200b56b8310a3ff0fcaf310976e416f745d24fa06f02ebef30baeb1c59cc"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/ForestLakeRide_Supports_05.asset": [
+  "team",
+  "5a04697f86b0ceb9b47ef4940a385f018aade2f0da374d9103dc3441ded99682"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/ForestLakeRide_Supports_06.asset": [
+  "team",
+  "5693045ab49099be3baa38e03619d6e92bc642bdfe3b57691801d9d7329c8364"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/ForestLakeRide_Track_00.asset": [
+  "team",
+  "afe06f764513d5ed422271c98c6d523bfe1b7a77729c0bc3c3c07ff9c923daaa"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/ForestLakeRide_Track_01.asset": [
+  "team",
+  "5c8d20acf7491564cfb1bc20954bde37a946f9dfe9bf785614b878f584db85a9"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/ForestLakeRide_Track_02.asset": [
+  "team",
+  "b009b5f9658e2b3d1fac0eaf589ec2906734dcfd42e512a80520f9cf6673f37e"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/ForestLakeRide_Track_03.asset": [
+  "team",
+  "317bd956537dd8ffe6da7a94988849a5b2bf112809ae43e8ec824bffdacd23ea"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/ForestLakeRide_Track_04.asset": [
+  "team",
+  "190ca58ac2246782e113cd54c8cce03be318e3b1a18bdf965d47150d78ff896c"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/ForestLakeRide_Track_05.asset": [
+  "team",
+  "36b41690059385e058b1a8832916a2d69eaeca81eb6fec4898eca49f3f7b159d"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/ForestLakeRide_Track_06.asset": [
+  "team",
+  "0ba663b687cfeed7b9c9fa29f73d577f19809b9316bad680b58d4321f2d5d0ea"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/ForestLakeRide_Track_07.asset": [
+  "team",
+  "393581b0fdeeafbd9db2ab1dc95cbe38e2a1ffb0ed7e28971dbf783928d853d1"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/ForestLakeRide_Track_08.asset": [
+  "team",
+  "b2ec8457e281795ad687d75341b359d27be7544b5a6ffe520f9023b90b8f0bb2"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/ForestLakeRide_Track_09.asset": [
+  "team",
+  "55cb402f5688079d30eaddbe69396b28570292a0e5419cdf0e3c9e8fec151951"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/ForestLakeRide_WaterPiers.asset": [
+  "team",
+  "ce01d191c4d73ab30e0dc1b6f0c2dae39dc45010e91b15877d6662229c91be1d"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/GardenStatue.asset": [
+  "team",
+  "b3068090a09d841a45e8f70dc7eaac0f263c7afb6fd42af3ea2b4cca62ac49d0"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Ground_SnowTerrain.asset": [
+  "team",
+  "5409c8c965f64ff51f8629f9d87f9455f14a6bb009bffdb9d6abf0bb795d1521"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/IceBridgeRide_SnowHills.asset": [
+  "team",
+  "d3bf2ac343fdb5068d65515ff50d4f0937a049d53405e92ba492651e63d0b04c"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/IceBridgeRide_Spans.asset": [
+  "team",
+  "c79140283e1bd7a2e862998679077aa2f2db12d0a8ee37a77895ba0cbc630ed3"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/IceBridgeRide_Supports_01.asset": [
+  "team",
+  "e1fa48cdf7ba27b5a814afd3c2c0b518148b5410bfb25b13463844227499bfca"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/IceBridgeRide_Supports_05.asset": [
+  "team",
+  "0cd76382dcf1b4df2ba3268ec5aebd774d597b2406c90452c1fa6bca34d2259f"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/IceBridgeRide_Supports_06.asset": [
+  "team",
+  "2f580e642a022c03e83aee937e28309b093ab9c5495003f076ad375106985363"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/IceBridgeRide_Supports_07.asset": [
+  "team",
+  "340f0ea2411b8ebfe988f5f0efe39906b8e2353dd025bd001221bfffabb1be12"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/IceBridgeRide_Track_00.asset": [
+  "team",
+  "9d4f48218be511bf8c07ac53d7af9a172bd5f6cb14000aaaa196de347cca1f01"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/IceBridgeRide_Track_01.asset": [
+  "team",
+  "0f356577ef083590690f0ef66966b313c0dd84076b0f76c5fc63999bf950646a"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/IceBridgeRide_Track_02.asset": [
+  "team",
+  "f9ea0ec941c34c66c2011d8a89fdfc1fa32e9e245d3888584d83ffa3e3d0c4ca"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/IceBridgeRide_Track_03.asset": [
+  "team",
+  "b386bfb58710337773dbfba0b2a1cd1b8dbfe6764c89ba0d7358ae87fe61c9c7"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/IceBridgeRide_Track_04.asset": [
+  "team",
+  "d3c994453d1a7df7c334a55e39187dc509e38a8d891e8ea5709fcf26f4a933c7"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/IceBridgeRide_Track_05.asset": [
+  "team",
+  "cd49a622ea90b07e2e1e9ea73ed6d0d6db9e083cef2090c3295f34a885bd6af4"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/IceBridgeRide_Track_06.asset": [
+  "team",
+  "f4ce24fb16561a6238a7973497772573c462e42c8bad617bb58e240c72a6fe29"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/IceBridgeRide_Track_07.asset": [
+  "team",
+  "843ddbc8e939a8541ab3fc3f865f1703c6137788ef4efff497a5dcf840beef7d"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/IceBridgeRide_Track_08.asset": [
+  "team",
+  "824ea4f86453186354becfd2cf0d94ca09006e6b14d4a1c8fc67f1105aee9ee8"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/IceBridgeRide_Track_09.asset": [
+  "team",
+  "ea45f65cad425af71c54f59b6a00fc20bbd44108d403705bc18803e8640fe532"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/L1_BoardingSteps.asset": [
+  "team",
+  "667c86fb88ac724e74f9b36adae892509e10bbde0f2ec1b2313184a702c24b2b"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/L1_StoveFlame_1.asset": [
+  "team",
+  "2b69ce1247a687a289df71a884b18552e0f2c9fedf1d8703a81426427639dfd0"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/L1_StoveFlame_2.asset": [
+  "team",
+  "2cbafc3f4ae26740114d0637f8aed471aa3bbc8a31bc382d377bec139765b08f"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/L1_StoveFlame_3.asset": [
+  "team",
+  "c209fc608685c48896f56aba9b00e096f047390ed8a34981c2b92df098f10c06"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/L1_StoveFlame_4.asset": [
+  "team",
+  "6eb65a3e5c46a6f5aa6d859e3cad25c4ee1649557b782806e0a4055951b9978f"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/L2_MazeObstacles.asset": [
+  "team",
+  "e7f4b814131f2250ba3546d196b81e85f308a484895fd17722ffcc9c12a7356c"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/L2_TallSpruce_0.asset": [
+  "team",
+  "a9c15bf4c05ca4cbe6dfe19a64a44e0cfc99923ec38abf4fad916f47212ec9b0"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/L2_TallSpruce_0_LOD1.asset": [
+  "team",
+  "cdaec9a2bdc880666fcb12e964d50eec370f9e51e233e1704e0d6b205ebe4d2a"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/L2_TallSpruce_1.asset": [
+  "team",
+  "79fe49faa87b855d0755f97f9d3b028c37f8aa58e77617bd631f0f5941a3c114"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/L2_TallSpruce_1_LOD1.asset": [
+  "team",
+  "a4a6a2c58e2af16f9836f024b939c2500dbf9a7f4ce5b53e917e81741ed91d18"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/L2_TallSpruce_2.asset": [
+  "team",
+  "1455e7a55abbcab6f031d3fae954175a6dc7b944d54e116b7c041ccabee46ab8"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/L2_TallSpruce_2_LOD1.asset": [
+  "team",
+  "39a1b8bf7cd5dda0620f5b770e5e4f5bc4e82e7fe0a9414ab8e9083f54a8c3c9"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/L2_TallSpruce_3.asset": [
+  "team",
+  "54f0b102f734e8e6d7a33a50aa5c726fa3be2a243c8f59d1ed3f9296b142f8b7"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/L2_TallSpruce_3_LOD1.asset": [
+  "team",
+  "fa2964bbe00f6ee476a89c7154a5e83246c56ac99f35c57cf7a8e4ee7d5087c6"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/L2_TallSpruce_4.asset": [
+  "team",
+  "18798c73d8f2700f54828d0369e04db5a8115aa5d2c00e93232b0fdaf7bf8a31"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/L2_TallSpruce_4_LOD1.asset": [
+  "team",
+  "35ce21ea57ea0d1c1df739c87a9f02419bc8d013b45dc55ee2cc6308341f8c72"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/L2_Understory_0.asset": [
+  "team",
+  "47b3424f813481175cec1a982a91ae8ac1523ef76e7dc89008b8d1b7c470a61a"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/L2_Understory_1.asset": [
+  "team",
+  "f2f9a5e0de33b52bbfdeb2aed65d0119bc1c9d676bdd67e98c9008ff0f57c01b"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/L2_Understory_2.asset": [
+  "team",
+  "601694ee7f28170204918a7807389f8b3457fbad732fea224095c95d51f1212c"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/L2_Understory_3.asset": [
+  "team",
+  "4bc5062a6e4ad065cf80ed4d275691af02051cfe28a38edb7de47590316eb7c5"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/L3_CaveMountain.asset": [
+  "team",
+  "d487480be6aa0adb17d75711704e5b1904534782f01c5cb1284ed472bc38cd6c"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/L3_GlowGems.asset": [
+  "team",
+  "7b1993797afeac8803c6eecc0ff28929c4e2a48464bf2b0d7abc7c645fc34539"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/L3_MineTimber.asset": [
+  "team",
+  "d620e88aace02ef00aaf7292dfbfe4425ead9b4a29b38ba9388a17f81310febb"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/L3_MineralGlints.asset": [
+  "team",
+  "aa3f89ac91d7c677d0219fac1df7b65decde181fe56f776cba07e5d94c4f8ff2"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/L4_PuzzleRoom_Dressing.asset": [
+  "team",
+  "b69084a49baa3742c5555c4a1cfee4ebff463272a47c50dfeee3271dfb352b24"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/L4_PuzzleRoom_Shell.asset": [
+  "team",
+  "2305c8510e7c9ba0a75dd1585501714096ea6692a48cbe587f252cb5f1b2cc4d"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/L5_GiftVendingMachine.asset": [
+  "team",
+  "1bca0e9458ff00f0861576c1eb8e2a5a5bbe5a3aedc8e6d8f3e3e0b667040b9f"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Mountain_A.asset": [
+  "team",
+  "ce4845a75ca551a5c7f32304117e08e0eef916c74261fc3e167949e0b09e9627"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Mountain_B.asset": [
+  "team",
+  "bce7173152f7b8b6efb0b334ca70ebf0fcb6bd32d46939ca112b9a8e72008f35"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Mountain_C.asset": [
+  "team",
+  "e09a036ce4bcb0dbcd160cc7a07d53155a396a21905d638c522f21419fb39c2e"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Mountain_D.asset": [
+  "team",
+  "500adb7aa663cbe1817e4f3e4314084924e427d356857770fbe90fd01c78a9a6"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/PalaceHouse.asset": [
+  "team",
+  "483be83119473224765edd9e859093871336baf6533a4c2cdf87b4a3239d6496"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/PalaceHouse_Interior_LOD0.asset": [
+  "team",
+  "465661f71e84249f5ea919410fdd7f9218296c07c3058221dd6bfa022aea5c15"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Pine_Frost_LOD0.asset": [
+  "team",
+  "6bee70c42acc7292469a128755a696607c1b4b5c2aff22e92ab9f78c917fe9c0"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Pine_Pink_LOD0.asset": [
+  "team",
+  "4a3fe383a3b3084f7b798d22ddc32669c9030614f03d7e104f7b7625e0249493"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Pine_Slender_LOD0.asset": [
+  "team",
+  "57eb5159e82dd0435d26f85e47e90b411c5402bbb97583a975d6495deea34b9a"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Pine_Tall_LOD0.asset": [
+  "team",
+  "8384f8cf2ffffe40c70aed4903e986f855a13e1d8db2e328040ad683661de2b0"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/PlazaPlatform.asset": [
+  "team",
+  "9cdb74ba8975824797d6aa626900dc6be7dfae988240f40186fb58679a32164c"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Plaza_StringLights.asset": [
+  "team",
+  "14598e0e254258bcedbc63d47cac7d9ec107b655288050233c9b276c9092be08"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Grass_1_0.asset": [
+  "team",
+  "6ff7a73a416d3fdc84ad5b3c56766ebf8c2870fad5e5d88f55c662ae9ca18df4"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Grass_1_1.asset": [
+  "team",
+  "ed4f5befae3e382b76049db83b5368b50132bedc02a5158791a2db653ef10ec8"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Grass_2_0.asset": [
+  "team",
+  "a03f5641c654ebdb055d488cfc7c8312590e0b357e50ea8cb2938c8dff1eb5b7"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Grass_2_1.asset": [
+  "team",
+  "808980a1c6b6aa99346c6a4d3a918a2ea24a56e9c4e84af041cf8e4479c249cc"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Grass_2_2.asset": [
+  "team",
+  "d326910c75d275f0b803cdbb7733273307c2f14aca3cb87ba9149216a8ee4f55"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Grass_2_3.asset": [
+  "team",
+  "be857ab73781c23a7cffe2ed292c58c9072fea92d1631809e682d259b60583e7"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Grass_2_4.asset": [
+  "team",
+  "02eb9e81c8a010ce324c481671c5be957cfc96c6643d608af39df46a51fc5e16"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Grass_3_0.asset": [
+  "team",
+  "136519a599875cc2dd6ed7ab0fd7eeefd21edd63fa3c9c445b099c70014932da"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Grass_3_1.asset": [
+  "team",
+  "9addfeeb606b3be562ffd2a4350b4358a40107ea972414c29f7538d8a40f98dd"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Grass_3_2.asset": [
+  "team",
+  "65a34986e80e82ee721548d1c8584da6baf09e8b17c0fd89866ba4f83517d436"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Grass_3_3.asset": [
+  "team",
+  "72d41d351e28d14e90dcfcdc0d6bd3afb11f12f0d3982daa0e81f80f94cbeb22"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Grass_3_4.asset": [
+  "team",
+  "af7b912d48f5655e0aa296bda353a2ef0ecf4df572f47d3388628b3356624892"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Grass_4_0.asset": [
+  "team",
+  "487fffa1bd4d9c25a52fb82fdb603fa25343a0f4443a5faf2c754027b5ef49a1"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Grass_4_1.asset": [
+  "team",
+  "a965e14e204fbc477f334482648191b185c83645cb6769bb91a72c82dbf2503f"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Grass_4_2.asset": [
+  "team",
+  "388f86c3d45ae6d6caa130784a5904bd3b6f1bfc27979eec52cd3a29679b39d4"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Grass_4_3.asset": [
+  "team",
+  "5b6482e651af4e3cc6e6a52da71e7c74c42a68f7d1025c84b772f9951f00770a"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Grass_5_0.asset": [
+  "team",
+  "a2027b4dd6d6ef96b8a9dd615da162dee9e8a9783198238d60469c87bd331a20"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Grass_5_1.asset": [
+  "team",
+  "8970eef2e7416bb3310fc1f6284984972cca6152affadd6f728e9ba12241e5e0"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Grass_5_3.asset": [
+  "team",
+  "d0947bdf33e4297228fea6845d202ac97a530ba0a7e9a0723597d9f361c7b818"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Hoarfrost_02_fine_blue_frost_sprays_LOD0.asset": [
+  "team",
+  "9f9e6db3cbf70e6f3e8865b0049fe16a704b5eccc52f5a84b57f401bb702cf11"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Hoarfrost_02_fine_blue_frost_sprays_LOD1.asset": [
+  "team",
+  "16a0cb5160565ef5908a3b37ec102fa7fbde63dd7cb794147e1d2a2636865b4b"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Hoarfrost_02_forked_bark_LOD0.asset": [
+  "team",
+  "88fee20a7dd598d56d2d05dc12dda58cb7914549b85da637960fe824045a9ec6"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Hoarfrost_02_forked_bark_LOD1.asset": [
+  "team",
+  "2a5703129a61954a92310a244491f8793ac0ac126267eacb4a51b9342684d28f"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Hoarfrost_04_fine_blue_frost_sprays_LOD0.asset": [
+  "team",
+  "6dc18382d45dea750666a0e67d02ce7d93666ab66c8eac21ebc682026074ebe3"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Hoarfrost_04_fine_blue_frost_sprays_LOD1.asset": [
+  "team",
+  "1a90ad9cba9ef20856dbe20202b54c7dd00cbb99a4c376adaeac045a31f7088e"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Hoarfrost_04_forked_bark_LOD0.asset": [
+  "team",
+  "026d63b8c5e3ad51fc267faaced22806100324c18a0c13197a4b6639e09d1c51"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Hoarfrost_04_forked_bark_LOD1.asset": [
+  "team",
+  "f1a99d8909207962086c76494653d09dfdc8ef3c9c5b9d3132970f7389443218"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Hoarfrost_05_fine_blue_frost_sprays_LOD0.asset": [
+  "team",
+  "eac442075e07bd8f1e508f2f4b71942c1e955bce88f08ea6f46ec51240209202"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Hoarfrost_05_fine_blue_frost_sprays_LOD1.asset": [
+  "team",
+  "9d3b4c760ed0cbd77d3fed4cf1bf37354bd916cba65b3b30d63f16504c7045ac"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Hoarfrost_05_forked_bark_LOD0.asset": [
+  "team",
+  "3d6c4f5787ba6a3ed86f2eb04a6892f27aac4f82225c7721e596c71b71f694ca"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Hoarfrost_05_forked_bark_LOD1.asset": [
+  "team",
+  "8d2bf9d4dd1913c751649b53d2f0a5c524182bc950e6b207ec9f736c86733f29"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Hoarfrost_06_fine_blue_frost_sprays_LOD0.asset": [
+  "team",
+  "9fd765a9ca328d59d10e9c997fb979d484ebe796cfdf21abc32d062c32477417"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Hoarfrost_06_fine_blue_frost_sprays_LOD1.asset": [
+  "team",
+  "30ffea3ad668c175c1a48a72ecaf447064581dfa0ac12ed6aa0b0fbd4098d391"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Hoarfrost_06_forked_bark_LOD0.asset": [
+  "team",
+  "1fb4491b50b5ac6e4c942f103ed0f4e7bfcaf2982bb539d82c4896ad52731ada"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Hoarfrost_06_forked_bark_LOD1.asset": [
+  "team",
+  "9f6e190d448bbe2210ea9f17f3ae7f3253dcb91eadfbd4057436f94458c02d15"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_SnowRidge.asset": [
+  "team",
+  "a0f70e510c7d4af82c72ca6217df08315acb64510a81a6c5dfd43a6c9692f8b3"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Snow_laden_fir_10_LOD0.asset": [
+  "team",
+  "33fc07dce790a5dea6cc1122bb4f5fd8667bb9c498f51bf4f45c8a34e0cc4637"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Snow_laden_fir_10_LOD1.asset": [
+  "team",
+  "671140680c69343687a865205f4899ed0092c3cfc9d7de1bd322ad0145c1893e"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Snow_laden_fir_11_LOD0.asset": [
+  "team",
+  "c7fe501f02ea20a6eb91c3414bc791f2d59d34d9efbceeabbb5ea483cb6a1f26"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Snow_laden_fir_11_LOD1.asset": [
+  "team",
+  "9b10c7b21c9ccd25fd17b46ff259bd0f87233a6e52a72ce3dee524b4589af898"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Snow_laden_fir_12_LOD0.asset": [
+  "team",
+  "c3813ea1e4d79d0f821576eee7aea5d28cac695edf3f11b8e8693d08c7132543"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Snow_laden_fir_12_LOD1.asset": [
+  "team",
+  "a8cf7477795c6346affe9594f18dc99cfd8f05323d5c01eff8250538040715e2"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Snow_laden_fir_13_LOD0.asset": [
+  "team",
+  "30ead8bddf8563e75ccd76e759151205f0f3e0afa839f3434e35153276d00a8a"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Snow_laden_fir_13_LOD1.asset": [
+  "team",
+  "d00bd0492bff4323e75769240a810a32cd916801c03ad1c2c6831b3ea86c1100"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Snow_laden_fir_14_LOD0.asset": [
+  "team",
+  "d1f49e75f0ab66dabfcc1a6906f01e7e36db7dc90a4a787c56f5d67261a955d8"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Snow_laden_fir_14_LOD1.asset": [
+  "team",
+  "b7e12ec08acf422d664050537bd744a9e3b1e8b14c1a347eff8ac554310c48de"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Snow_laden_fir_15_LOD0.asset": [
+  "team",
+  "afc75e545599f8e7018fe68b6db41fc7719f31d48cb8af9d3fc2375139a1dbac"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Snow_laden_fir_15_LOD1.asset": [
+  "team",
+  "1555fa7dd3e29166f8d9c170ad97f4d2cec617d354029ba1ffc6147574e447ae"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Snow_laden_fir_16_LOD0.asset": [
+  "team",
+  "8248d3282414c6270198e65c3a73634e24a72f56de99270c662c0fac9c030e90"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Snow_laden_fir_16_LOD1.asset": [
+  "team",
+  "71348660c8d33b8dba681e72ee301cfc48312e0741383b4131f529ddafb96102"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Snow_laden_fir_17_LOD0.asset": [
+  "team",
+  "ac261a7d646c930fd435eade786cecc9fbccf310718dc7f038b8bf88d018ebbf"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SR_Snow_laden_fir_17_LOD1.asset": [
+  "team",
+  "4104fe7860d04d86eb5624f30172eedc40148d891efeed5af27bd39d6d4a0958"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SnowForestRide_Supports_01.asset": [
+  "team",
+  "ddffc9e2a98f320cae47d3a1e10fe123e4083a47cc7944afa35ff0c604ff52c2"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SnowForestRide_Supports_02.asset": [
+  "team",
+  "cea2b833b02a22bab748dcad639cfb98f03f2ec5bf91b9e768f071465d2d61fc"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SnowForestRide_Supports_03.asset": [
+  "team",
+  "ac8f7d73813db6a494184561a98d48e9117a1a9ba70e3bd027222666d753e15a"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SnowForestRide_Supports_04.asset": [
+  "team",
+  "5d2156a756c3f1657da4ed3adeb675d0b60a39877876312db44404f5f42a8789"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SnowForestRide_Track_00.asset": [
+  "team",
+  "c62915ff66527356e454159121f7784ba446428295b9b74d565fa08ed8c43939"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SnowForestRide_Track_01.asset": [
+  "team",
+  "9abb821d3047eb8e0f2d822f2dc17fab544411cbfdd2466a912b3d602cfc41a7"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SnowForestRide_Track_02.asset": [
+  "team",
+  "32ba4c5cc46655b0d890818d21209013a8784e9c9d7078874caf88c56bdfe8d8"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SnowForestRide_Track_03.asset": [
+  "team",
+  "80d4bbf24dfc57f37b2347d3c5bb5a5bbee6735050e500cfb2b5298d952ea12f"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SnowForestRide_Track_04.asset": [
+  "team",
+  "6b54d5567b8b768ed42a4e48425af0fafe86351c727cd751b79d1159ebcb8cdd"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SnowForestRide_Track_05.asset": [
+  "team",
+  "9d4179f555a1a3669dba1eea46e77d3fbaddf7f5f518fc2cab9438bac97a5fc6"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SnowForestRide_Track_06.asset": [
+  "team",
+  "9b0768132b3ad2cf01d39c9f6822b264e754844f3e5e298f76caaaced81c9490"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/SnowForestRide_Track_07.asset": [
+  "team",
+  "082932ea121214f41c1c11c3b145bd0a1991910400fb9655b8189930833958ab"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Tree_Golden_LOD0.asset": [
+  "team",
+  "f8c1c42493ff1f317d0226b595092ce1d1acaeedba44b9db7297527d2c4349fb"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Tree_Lavender_LOD0.asset": [
+  "team",
+  "b0904d9c5de7f6d5607a9803a02bcc45cfa7715912f07f2477650ee5c04f6d0d"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Tree_PinkSmall_LOD0.asset": [
+  "team",
+  "731bee62d16781f4352ddbfd5968f17b95a3ea3337debe7c7e3c598f4b2f5c80"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Meshes/Tree_Pink_LOD0.asset": [
+  "team",
+  "a94768876072e8ee7d10441df2ee40f572720371e24cc3539627cde3c26c62f7"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Prefabs/Bosses/Boss_candle.prefab": [
+  "team",
+  "b9be3ef79af881988d7b76398b31ce96b321260b0251219500398368828378c5"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Prefabs/Bosses/Boss_coal.prefab": [
+  "team",
+  "4956524086bb446e6d8d27fe548666ed514ad0a4540b93596c72b3db14fc976d"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Prefabs/Bosses/Boss_ghost.prefab": [
+  "team",
+  "87a30e05359f0f5f44af61b56864800249146ecf2d3afef8a89328292db3635d"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Prefabs/Bosses/Boss_giant.prefab": [
+  "team",
+  "4511ed00a9c05ba5efa5279fd9737c63d18d48b793413b69868c66f872a99d58"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Prefabs/Castle/FairyCastle.prefab": [
+  "team",
+  "a01674f5e5b0527d2d2b97045325b247cb91a07c6e750b441cdefc7c13d3ac49"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Textures/ForestSkylight.png": [
+  "team",
+  "3905958dfbcb5f02d1485a1fc1b5316842159fa2d219c04d5f91fa6ec364f835"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Textures/L2_SignText.png": [
+  "team",
+  "38e725b0af68c7f3842018afc2ec3dd2ee37920fa19c8e4acbee5aab8bc22a15"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Textures/L3_MineSignText.png": [
+  "team",
+  "2a91e41c8c8d64ee27e80f410872fb433ef0ac55c1d2afd1bc1d8bf1d549fb37"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Textures/LakeReflection.exr": [
+  "team",
+  "d525b2ffb9c1beb5a48be511efd36b4a2c75c74c19df993e6c2c9e5b68fe246f"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Textures/Puzzle_CakePhoto.png": [
+  "team",
+  "5782ab53c3ad1ad20ef1fef59b7f3e53bfb209a286586ce09d1f86746cd13cb3"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Textures/T_Bubble.png": [
+  "team",
+  "7a08130c63ded083de25e80f3b7a5a77e019af53ea204ee42ffaa05ea1825dca"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Textures/T_CloudPuff.png": [
+  "team",
+  "683f1ac52793698b02b02d555eb660222322c1214f7cecb7e8697b21c94b355f"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Textures/T_MistPuff.png": [
+  "team",
+  "4324e9a9307313613299a7dcb2082ec06aa48257a28a86c2611a3e867c32d62b"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Textures/T_SoftDot.png": [
+  "team",
+  "1f993e692b3862a16a72e02d0190bb1cb8fe59db590610f173b38ec57a52b601"
+ ],
+ "Assets/WinterFairyTale/Generated_SnowRidge/Textures/T_Sparkle.png": [
+  "team",
+  "69d77fcbfdee4d597f1a257a201f422fe2aeefb2b07e819995b4f24edd69f28c"
+ ],
+ "Assets/WinterFairyTale/Previews/BossSheet_1_coal.png": [
+  "team",
+  "954fb77ac2baaa303c86e595a3829b5dbf1b8f0971622cb0821dc92f1a20ac40"
+ ],
+ "Assets/WinterFairyTale/Previews/BossSheet_1_coal_cute.png": [
+  "team",
+  "0bf08c815bd794bc50ca7be6ec7b727c00e08bfde907d0a3b06fc04692b761f7"
+ ],
+ "Assets/WinterFairyTale/Previews/BossSheet_1_coal_taunt.png": [
+  "team",
+  "50157a14706dcd91d8232dee9836518960e69ce0d4029051ad1fbd8e353bb8dc"
+ ],
+ "Assets/WinterFairyTale/Previews/BossSheet_2_candle.png": [
+  "team",
+  "43bf6a569c4d049eb8b76ea3da8801a42253f4e73f92ed90d2889055a67d8c6d"
+ ],
+ "Assets/WinterFairyTale/Previews/BossSheet_2_candle_cute.png": [
+  "team",
+  "ba8b4075697ec8a9289bed3737d4dda3e002a43491027d1d537c9a8a86e8cd2b"
+ ],
+ "Assets/WinterFairyTale/Previews/BossSheet_2_candle_taunt.png": [
+  "team",
+  "a821a9e10028b9a2b8a5d2f9b5cb1ad6cd074f283380fa2e2b73bbb83bac5896"
+ ],
+ "Assets/WinterFairyTale/Previews/BossSheet_3_ghost.png": [
+  "team",
+  "06fb3dbadd3bd14183a3e737b902d1000334352b7f02c0519e44a69ca39bbc1e"
+ ],
+ "Assets/WinterFairyTale/Previews/BossSheet_3_ghost_cute.png": [
+  "team",
+  "ab11d1d617707e60eed39d450729cbf0b526b1205f569f17f0531fe028a49f6c"
+ ],
+ "Assets/WinterFairyTale/Previews/BossSheet_3_ghost_taunt.png": [
+  "team",
+  "6b51c4174cb5544af0b98db500c975a399508814bc29b64f81aed5dd9d82a238"
+ ],
+ "Assets/WinterFairyTale/Previews/BossSheet_4_giant.png": [
+  "team",
+  "655f3549752588097985cda2b6b17e3b04abc5ed5856c875157c0b3b44d1ab03"
+ ],
+ "Assets/WinterFairyTale/Previews/BossSheet_4_giant_cute.png": [
+  "team",
+  "22df089e90c9bc9bd03d4678f756471fe113d946fd667adbdc202d8ca6132a29"
+ ],
+ "Assets/WinterFairyTale/Previews/BossSheet_4_giant_taunt.png": [
+  "team",
+  "9a9ff5c60ff3be4bb8a747dd93c68f84b938e1c66f0e400dcbfe3dc804d04d90"
+ ],
+ "Assets/WinterFairyTale/Previews/Cam01_Hero_Bridge_Lake_Castle.png": [
+  "team",
+  "78d36f49f9d814edc149f619c7efc292b05adf55192b68297715a7a9b5820f44"
+ ],
+ "Assets/WinterFairyTale/Previews/Cam02_Overview_Aerial.png": [
+  "team",
+  "3985ce49dc45fd667d7e1dd49b41fa3dc376c6cbb02d6a353cf466c4b5232dd3"
+ ],
+ "Assets/WinterFairyTale/Previews/Cam03_PalaceHouse_Spiral.png": [
+  "team",
+  "bd6d7609c1424a6e3d1b17572cfc7b9148fe379753dfe424bb1cdc242103c17f"
+ ],
+ "Assets/WinterFairyTale/Previews/Cam04_SnowForest.png": [
+  "team",
+  "6eacfbfc7cde41ef198c3f34555302bce8d1063b3e47856de872f924e4d405c1"
+ ],
+ "Assets/WinterFairyTale/Previews/Cam05_CircleCourtyard.png": [
+  "team",
+  "c0a0196f43e58b7f67074de54069f85d7468e1ecae81adfc728e7a5881c845fb"
+ ],
+ "Assets/WinterFairyTale/Previews/Cam06_Castle_Closeup.png": [
+  "team",
+  "ce870cf8d91ace474acc8823a0b5f7a41275b8fe3a89af0a46f0a611e9704eb8"
+ ],
+ "Assets/WinterFairyTale/Previews/Cam07_LakeShore_East.png": [
+  "team",
+  "22eb9fab69dfada3f33974e6654ca918c0f59824707f3335e90f22880751700a"
+ ],
+ "Assets/WinterFairyTale/Previews/Cam08_TopDown_LayoutMap.png": [
+  "team",
+  "eb0c81785ef97f2476ae0ae445603d201901dea434692e3807b22a177fb4cfca"
+ ],
+ "Assets/WinterFairyTale/Previews/Cam09_Statue_Pond.png": [
+  "team",
+  "aeb0c041eb83c4495a6b068465bba9735a7254b985a668ad7cf6515fde4e9223"
+ ],
+ "Assets/WinterFairyTale/Previews/Cam10_Coaster_Loop.png": [
+  "team",
+  "92e92e76b14467630726978ea2c91c82013cec52a29714e73d2aef236e79e3b7"
+ ],
+ "Assets/WinterFairyTale/Previews/Cam11_Coaster_BossStops.png": [
+  "team",
+  "002ed7bf6ddb162cdb953961bafdfaf5b4bada0c3976d1aca6fa7ed1f50f80d7"
+ ],
+ "Assets/WinterFairyTale/Previews/Cam12_Castle_EndStation.png": [
+  "team",
+  "1a51357004a3fb17185d6ee5b2a548114216e918a993f5441e01bac7109c4a8e"
+ ],
+ "Assets/WinterFairyTale/Previews/Cam13_Coaster_Diamonds_POV.png": [
+  "team",
+  "639cd4fc089a3c8310de1024dbdd5bb3370e11227400d9e735d2c66fd2f048d4"
+ ],
+ "Assets/WinterFairyTale/Previews/Cam14_House_Kitchen.png": [
+  "team",
+  "292b5afc2dd6ac040af165a75c98a51c2d89cf0faa8b992cb0d25f150f5d2aac"
+ ],
+ "Assets/WinterFairyTale/Previews/Cam15_House_Cutaway.png": [
+  "team",
+  "df84e0a234064a748786e0c80eff55781a5aec27784f5e6006301232b4ed7f63"
+ ],
+ "Assets/WinterFairyTale/Previews/Cam16_House_Bedroom.png": [
+  "team",
+  "7602e3608fb201a76b7ac8ffba9a1c6504bc9088c8d03e3218ac686a960f05a3"
+ ],
+ "Assets/WinterFairyTale/Previews/Cam17_House_Entrance.png": [
+  "team",
+  "bc5917fc82ceb68b52154b9e751a4d55772f27bd7f133c827fce1189b4ed8bdd"
+ ],
+ "Assets/WinterFairyTale/Previews/Cam18_Boss1_coal.png": [
+  "team",
+  "a5afa5e64a79f73dbbb86ee2680657f33850e413840a2bb3d0b02440cfd53981"
+ ],
+ "Assets/WinterFairyTale/Previews/Cam19_Boss2_candle.png": [
+  "team",
+  "1a1a81dcd0970abea99e996adf17842d7fae8871442bf70f8fdaf52889015ec6"
+ ],
+ "Assets/WinterFairyTale/Previews/Cam20_Boss3_ghost.png": [
+  "team",
+  "7224dbe7ce3192659a5168dcf36889b5a3450208ba9309195451850cb108309a"
+ ],
+ "Assets/WinterFairyTale/Previews/Cam21_Boss4_giant.png": [
+  "team",
+  "51261b1895eb003adff90b2ae77fa04b86770ada7a4a373133c397d1eba3e4d2"
+ ],
+ "Assets/WinterFairyTale/Previews/Cam22_PartyHall_RiderView.png": [
+  "team",
+  "970314032d02f0e776ec1eab0c41305a762688be0f13b0970462790ff290ca0b"
+ ],
+ "Assets/WinterFairyTale/Previews/Cam23_PartyHall_Interior.png": [
+  "team",
+  "11152f703f343702095a1e1b1899df1649c5c715afa811da7bd44ea4c2fd08b8"
+ ],
+ "Assets/WinterFairyTale/Previews/Cam24_Finale_Candle.png": [
+  "team",
+  "4da61a35e02f9d6c4b32a84455bccc7730a06bfc1b4b3ab56f129417c7fe5f06"
+ ],
+ "Assets/WinterFairyTale/Previews/Cam25_House_TrackSection.png": [
+  "team",
+  "5cfadc685eed4159a729d8f55dc39af9d33a073367c05fa828afffe3c6dac3dd"
+ ],
+ "Assets/WinterFairyTale/Previews/Cam26_Riders_Start.png": [
+  "team",
+  "7769a8299e2ff89de0f715c84d6b1283cd84acfb6b2a82483cdd4896d933dff5"
+ ],
+ "Assets/WinterFairyTale/Previews/DigiPhant_Prefab_Check.png": [
+  "team",
+  "3b63ac1dbe69d448bda9ab851e1da26610116750fa19dc7aa2b08a1136594e6a"
+ ],
+ "Assets/WinterFairyTale/Previews/DigiPhant_Prefab_Check_Rear.png": [
+  "team",
+  "26465554e4786a1e6bca00012dad3b7c4bb82bad4195db5b1ad4d6c80edd281b"
+ ],
+ "Assets/WinterFairyTale/Previews/DigiPhant_Prefab_Check_Riders.png": [
+  "team",
+  "ff7e1433878c43ccf546f41e2df94fe2f29ea2511134969aa57b2bafa3d37eab"
+ ],
+ "Assets/WinterFairyTale/Previews/Play_Boss1_coal_friend.png": [
+  "team",
+  "167b11774bd779f9d391e10c5c6433b92856f6c6ee5dcf403b677a7c42130111"
+ ],
+ "Assets/WinterFairyTale/Previews/Play_Boss1_coal_taunt.png": [
+  "team",
+  "7f805767772a069c3d52691223d8f2d5df1d4b2f22e9be176d5051bd718a3d3c"
+ ],
+ "Assets/WinterFairyTale/Previews/Play_Boss2_candle_friend.png": [
+  "team",
+  "2a60161687d54b3d0bcdbe31e303501215ef61ca4d4bc94e17f7b54a8d92e19c"
+ ],
+ "Assets/WinterFairyTale/Previews/Play_Boss2_candle_taunt.png": [
+  "team",
+  "4460ab4844db8cda545c159fd231d207996f8cea86a0adfbac95df9d928e50c5"
+ ],
+ "Assets/WinterFairyTale/Previews/Play_Boss3_ghost_friend.png": [
+  "team",
+  "887ab60fc2d5d0c267dc80df611d4bc4d20ca10db6efea4bf2a0bad6464a77b6"
+ ],
+ "Assets/WinterFairyTale/Previews/Play_Boss3_ghost_taunt.png": [
+  "team",
+  "30ed506325eb783c71f96ccf0be42bfdc19132077dc44d998ab48618fcb0d2f5"
+ ],
+ "Assets/WinterFairyTale/Previews/Play_Boss4_giant_friend.png": [
+  "team",
+  "e5f020a9fc59898baf2f2d5ddeaa0f1046f92d83afa9b26ea532886bd86c876f"
+ ],
+ "Assets/WinterFairyTale/Previews/Play_Boss4_giant_taunt.png": [
+  "team",
+  "2b326ad50416408366b01a47fc96a2644a2f315f471fea1610b601c700416565"
+ ],
+ "Assets/WinterFairyTale/Previews/Play_Final_friends.png": [
+  "team",
+  "411b5684ce7a72fcd90906c5fcb48dc9824064225d712c05db7de4d1f1f894b0"
+ ],
+ "Assets/WinterFairyTale/Previews/Play_Final_party.png": [
+  "team",
+  "8b66cda8219b2e266e6a1b5486dd5c977812a1449cceb1af5ec8c363bb6625fc"
+ ],
+ "Assets/WinterFairyTale/Previews/Play_RideCam_Boss2.png": [
+  "team",
+  "c34c8ddce8a6dd9e0d1f7db8bd78ff4d39d2d1cde7c648ad3aecffcdc6e7f34b"
+ ],
+ "Assets/WinterFairyTale/Previews/Play_RideCam_Finish.png": [
+  "team",
+  "e274963f9865846762857843571391cae2a5b6388b56bcc13375f0c7eb8ef6db"
+ ],
+ "Assets/WinterFairyTale/Previews/Play_RideCam_Start.png": [
+  "team",
+  "a3402e5ead4f93fcb1678454d6fc57f66d32e6da7fb9435d8d00f68d789c8ff7"
+ ],
+ "Assets/WinterFairyTale/Previews/Play_Train_Loop.png": [
+  "team",
+  "0e2a0a4307e6f2064d151205fcee302ed5b8ec00a24b6e69499cd79481a7730e"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam01_Hero_Bridge_Lake_Castle.png": [
+  "team",
+  "5f9050000df3dac1e11c42a009412632c37adfdc5897c780e4444b2fe1948aa6"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam02_Overview_Aerial.png": [
+  "team",
+  "e318a1ad06eae637e156a10ecde8c78f5815f478b21c5b3a9c56b4794edebc3c"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam03_PalaceHouse_Spiral.png": [
+  "team",
+  "3dd816d992059a40eea44731cb5f1f2ba7b0c4d9ea4db96124cead41f350aff7"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam04_SnowForest.png": [
+  "team",
+  "9fe6b61d9228f744c6d7496851fb83a21e47d9c8de756eebb8fe1066989edaa7"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam05_CircleCourtyard.png": [
+  "team",
+  "a696c2f3fa7f72ef51586041f5c9643f6f091fd664008484387bddb48be221b1"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam06_Castle_Closeup.png": [
+  "team",
+  "7744e847c4647f724b461eb5ffaeb413abdfef90f5404b11dbea80ec752c367b"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam07_LakeShore_East.png": [
+  "team",
+  "fe42e092f7081e20e6c2f1f045916bcec0c7a405c8192b374de765b86d7f4518"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam08_TopDown_LayoutMap.png": [
+  "team",
+  "e1947fbcf0ef61e6f993e81a0875239c5e3d29f65251b0e55bd98041c27562a6"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam09_Statue_Pond.png": [
+  "team",
+  "c11b01517c92e8f945e37373495c6c509dd7aae5500a3b6d34983a953702e53d"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam11_Coaster_BossStops.png": [
+  "team",
+  "47ea1ff036567f891c74e895986ec5032888758c238f02a90cee658323ad243c"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam12_Castle_EndStation.png": [
+  "team",
+  "81d8d82726e7e8598eeb0f85b6feb99018876b70f604bc837dc6e153fbb1d635"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam13_Coaster_Diamonds_POV.png": [
+  "team",
+  "26f3a9b97b4381d5506f13a219eac23b3c2ba61677ab8ba8d2fc9d8a9647ab95"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam14_House_Kitchen.png": [
+  "team",
+  "a9abd77390a769ea695d25f2011b6a963e2c58813adec15bd7104221d8ff20b6"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam15_House_Cutaway.png": [
+  "team",
+  "20af6b4f8cfda7dc45f9e30b3f9c1358a1c702cddce497e8e092d85a3defd02f"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam16_House_Bedroom.png": [
+  "team",
+  "c27ffa0e76d2e8947e78d0c110ed73f5f6591285b0ce689be9c47a3eb2cd6688"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam17_House_Entrance.png": [
+  "team",
+  "bd5be3ce8b290f1fb9780b99b3cdf1915cb57bb6466b06184a1238c5c09d378f"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam18_Boss1_coal.png": [
+  "team",
+  "59a43c70f2713ec8bd34315e826348ef54d4fdc746c9e7b13aea8baef9750f10"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam19_Boss2_candle.png": [
+  "team",
+  "d7c93ea2da8089b26801203d94c4a74b80e30c8c3db4507b3fae0896f582c22a"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam20_Boss3_ghost.png": [
+  "team",
+  "825806e339bb458d348884944e665aa12a1cdb903089e52aef7cf40dd7989f22"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam21_Boss4_giant.png": [
+  "team",
+  "7e009dda65765cdfa897e5eb5ca1b70da9964db41a09bbc14c158f6dd0949707"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam22_PartyHall_RiderView.png": [
+  "team",
+  "804ba774e0d5784d27e52ff7a64642bb8b5f7b1e99a5dfeffbd15a5eebb4df79"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam23_PartyHall_Interior.png": [
+  "team",
+  "9611280a5ccf22526c4536771e5b460a24c3d661c8fae9deebe379ccdcc589de"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam24_Finale_Candle.png": [
+  "team",
+  "38531d03c95a2cf01f0bf75e30ff2e37f51803476be375a465bf42fa2686b62c"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam25_House_TrackSection.png": [
+  "team",
+  "34b0f8e74e24eacf0bb3949c90c01ea2048efcf00c57b9948bd4f7ccdc25da66"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam26_Riders_Start.png": [
+  "team",
+  "ec2d257fa17e3e76bc3e11d10dbff0f031da9f6b6242d1255159b0248c3de531"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam27_PeachSunset_Valley.png": [
+  "team",
+  "455d6f139d828a5c1b584246490733c1266e12f41c8174042a88bde833d12356"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam28_SnowMine_Entrance.png": [
+  "team",
+  "6fa7e5984252dbae05896766b6122c1217036501885c3afd4ac8868303b49274"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam29_SnowMine_RideIntoTunnel.png": [
+  "team",
+  "8701c54a745453e80dc187be1740cd9c97f527a737778e8be12cf90665c6f9e6"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam30_L1_KitchenFight.png": [
+  "team",
+  "66be573dd5571e61ef94083c4d4ccca54f3bcf6017f4c19d00f8983adf43f98b"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam31_L1_DoorToTrain.png": [
+  "team",
+  "a657010ac4191a39c1262fc4db738421c657977107add96b6aaad161a9dc4fcd"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam32_L2_DropOff_Sign.png": [
+  "team",
+  "da37cb339c269c3d08a6cb6dcfb2d0a98954426d7c7b8ff32cede8c257785b59"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam32_L2_MistStop.png": [
+  "team",
+  "3d7fae86ba0cf97b0442ea2d0cfc2ccce5307e1ea194859df0eb1a8696a602a1"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam33_L2_GiantAtTheMist.png": [
+  "team",
+  "a94367e1b1526a360b91644c885554aa2473e198f4a72caa52c8a55614d429a3"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam33_L2_MazeEntrance.png": [
+  "team",
+  "19cf2a109c5d4965092c967cbe635f34916b3ddb379b012b6d54ef16809ac2c9"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam34_L2_ForestOverview.png": [
+  "team",
+  "2011e5e49b43f606f2a520b4cd4e87686c3ab223cbe981f2eb58d8798a3c7eac"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam34_L2_MazeOverview.png": [
+  "team",
+  "54b14f186f52f2a8d835d4649c21d03f5cbb8a9552a6c3d643c232e64720dd19"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam35_L3_MineGate.png": [
+  "team",
+  "782677660622152d1dbcbac6a66c6b8c0036236c4f0da22c435abd1f443154ab"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam36_L3_MiningHall_Claw.png": [
+  "team",
+  "69c6879cc34b0c2fa047668eae958a45416857c1ae2f9f699311956d195f5a2e"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam36_L3_NarrowTurn.png": [
+  "team",
+  "2ad051f470424cfa0a61ee7f95fa87f46331c28d0ba38b8a75ecb7fec9797c26"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam37_L3_GhostAlcove.png": [
+  "team",
+  "ac4baae3d769916e58e1e2159988333e933d460bd9de62fe91caebddd846fe8f"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam37_L3_GhostOnTrack.png": [
+  "team",
+  "46c8bd33979088acbc42f53e2bc11696cd66612d3689a7dba4546cbe2407ec58"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam38_L4_DarkHall.png": [
+  "team",
+  "a62606799a85c7539715e84430fab3768d3d8d37b110f45f29fcb83617f74311"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam38_L4_Foyer.png": [
+  "team",
+  "ab8eb317b0b4a26acf82ef69911e3729de9a1e4499d8d265f0c636fa210a806a"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam39_L4_Reveal.png": [
+  "team",
+  "f54e86971a90688d7eb769f68928e601519084970866ec785ebec281ce154b00"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam40_L5_VendingMachine.png": [
+  "team",
+  "c5a65f4ded64f426275cba2c25ef8ed5ba5e897d4dabffa174629fd3cd7cb186"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Cam41_L5_CakeLoop.png": [
+  "team",
+  "325bbb2110cfc3b684a88b6b4bbb81772fa53dbd0f325a525eb2275cc0dea8f2"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Play_Boss1_coal_friend.png": [
+  "team",
+  "e6dbc04f960f1401db8cf01e151917f3875c214afdeb475496a3c05ddd3d46a4"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Play_Boss1_coal_taunt.png": [
+  "team",
+  "33deb484387e051bfabe3e987fb39b04240d529ee73324c5ecb7814ab5824e71"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Play_Boss2_candle_friend.png": [
+  "team",
+  "370fbc90b3c61bc4bbb3e143bdac7d63d4716f687a541ab42a535689f54b0bd3"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Play_Boss2_candle_taunt.png": [
+  "team",
+  "5d92f4528d529b23720f9fb4536450ca94a369227e8ee7f3707a60b81dbca44e"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Play_Boss3_ghost_friend.png": [
+  "team",
+  "9aded1e42c31afd524c5901a2112b9722bd6f75955aafd596efae7d43f7a1d9e"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Play_Boss3_ghost_taunt.png": [
+  "team",
+  "81b2075662bfedac53e7e5365787f8637a6d3799e029f99de4e5c17c3510a39c"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Play_Boss4_giant_friend.png": [
+  "team",
+  "4f547bd1c47e5e346aa192abbbf0b0bf1e19e2410103a55d2a814c482e8a63b9"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Play_Boss4_giant_taunt.png": [
+  "team",
+  "8eaa74e43879c9f30a3cf4939174d269182f17e32c76ba69e30b8f8ef7e9e8e0"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Play_Final_friends.png": [
+  "team",
+  "77fa512afcd48ae256d35b61d16cfeccca3e7f4275390c06ad531e269c502301"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Play_Final_party.png": [
+  "team",
+  "cdc29d41a480be430591b027605f0641dd93a78128788fc8d67d067e15a17c75"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Play_RideCam_Boss2.png": [
+  "team",
+  "0517b8747858d37e5600f8075ba400a67070a3dd105353a5e4757005318ea06c"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Play_RideCam_Finish.png": [
+  "team",
+  "5f0f022c78159ce0559be806fee4e1bead9902566963508904fc7cb0d7e5ceda"
+ ],
+ "Assets/WinterFairyTale/Previews/SnowRidge/Play_RideCam_Start.png": [
+  "team",
+  "c9ce45c1c0970f6df46375f624730328fb2bd10656aede5f26fe55b594d44989"
+ ],
+ "Assets/WinterFairyTale/Resources/Cutscenes/PalacePhanny.fbx": [
+  "team",
+  "4b84ec9b31c6a10dabf85233590ad5db280c582ec48fcedfc1e745b7164d124e"
+ ],
+ "Assets/WinterFairyTale/Resources/Cutscenes/PhannyPlushRig.prefab": [
+  "team",
+  "d467fed1dc17f982e1501b9319e4898faaaa86b86dadaef319ecc6fec6394d29"
+ ],
+ "DigiPhantStarter/Tracking/gesture_recognizer.task": [
+  "team",
+  "97952348cf6a6a4915c2ea1496b4b37ebabc50cbbf80571435643c455f2b0482"
+ ],
+ "DigiPhantStarter/Tracking/hand_landmarker.task": [
+  "team",
+  "fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1"
+ ],
+ "DigiPhantStarter/Tracking/pose_landmarker_full.task": [
+  "starter",
+  "4eaa5eb7a98365221087693fcc286334cf0858e2eb6e15b506aa4a7ecdcec4ad"
+ ]
+}

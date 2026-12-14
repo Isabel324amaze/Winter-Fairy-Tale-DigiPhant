@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: M_StatueWater
+  m_Shader: {fileID: 4800000, guid: 7b4f8005507654524b6f3410a93928a0, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs: []
+    m_Ints: []
+    m_Floats:
+    - _Chrome: 0.6
+    - _EnvFake: 0.8
+    - _FilmAmount: 0.6
+    - _Fresnel: 2.5
+    - _Glow: 0.5
+    - _HueScale: 0.9
+    - _Smooth: 0.95
+    m_Colors:
+    - _Base: {r: 0.94, g: 0.96, b: 1, a: 1}
+    - _ColorA: {r: 0.37999994, g: 0.97999996, b: 0.8, a: 1}
+    - _ColorB: {r: 0.65999997, g: 0.52, b: 1, a: 1}
+    - _ColorC: {r: 1, g: 0.45999992, b: 0.8, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

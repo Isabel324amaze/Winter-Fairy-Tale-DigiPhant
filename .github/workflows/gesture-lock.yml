@@ -1,0 +1,23 @@
+# 🔒 Gesture recognition lock: every push and pull request checks that the locked files are exactly as approved
+# (GESTURES_LOCKED.md), then runs the tracking tests.
+name: Gesture lock and tests
+on:
+  push:
+  pull_request:
+jobs:
+  lock:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Locked files are exactly as approved
+        run: |
+          python DigiPhantStarter/Tracking/gesture_lock.py status
+          python DigiPhantStarter/Tracking/gesture_lock.py verify
+      - name: Tracking tests
+        working-directory: DigiPhantStarter/Tracking
+        run: |
+          pip install -r requirements.txt
+          python -m unittest discover

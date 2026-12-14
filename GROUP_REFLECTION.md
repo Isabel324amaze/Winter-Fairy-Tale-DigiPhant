@@ -1,0 +1,5 @@
+# Group reflection
+
+**Tested improvement — changing teams without losing the leaderboard.** During a showcase the second team needs a blank name field and a fresh diamond balance, while the first team still needs to see its score. We separated the current ride from the scoreboard kept for the lifetime of the app. In a simulated five-team run we used the Start Ride and Play Again controls between runs. Each new team could enter its name, and earlier scores stayed visible. After quitting and reopening the app, the board was empty. This test covered the team handoff. It did not test five groups of people on camera.
+
+**Remaining limitation — sound at the venue.** On the Mac connected to a TV, the opening music could be present in the project while the HDMI output was silent. In the fresh Unity project we verified that four music clips loaded. Loading a clip does not verify the signal at the TV speakers. Before the next showcase, we would connect the display before launching the app, play the opening through that exact setup and listen at the TV before admitting the first team.
