@@ -34,17 +34,19 @@ The centre player sets the pace. Each outside player watches one side. In the fo
 
 ## Running the project
 
+Open [Unity-Project](Unity-Project) in Unity Hub after restoring the assets.
+
 Download [Winter-Fairy-Tale-Team-Assets.zip](https://drive.google.com/file/d/14rU3b89-5bBplrdow4fmIvEbgRf4-vg1/view?usp=drivesdk) from the team Drive folder. Then follow [DIGIPHANT_SETUP.md](DIGIPHANT_SETUP.md) to clone this public project and restore its assets before opening Unity **6000.6.7f1**.
 
-The [restore script](restore_assets.py) checks 610 files against a [SHA-256 manifest](restore-manifest.json). The [pinned starter](https://github.com/kommanderpi/studentstarter/tree/4e6dab5271c618d1c0bfb2022c41c0d37cd8d69f) supplies 44 files including the elephant and pose model. The team ZIP supplies the other 566 files. No access to the original development repository is required.
+The [restore script](Unity-Project/restore_assets.py) checks 610 files against a [SHA-256 manifest](Unity-Project/restore-manifest.json). The [pinned starter](https://github.com/kommanderpi/studentstarter/tree/4e6dab5271c618d1c0bfb2022c41c0d37cd8d69f) supplies 44 files including the elephant and pose model. The team ZIP supplies the other 566 files. No access to the original development repository is required.
 
 | Project material | Where to find it |
 |---|---|
-| Enabled Unity scene | [Royal Rider](Assets/WinterFairyTale/Scenes/WinterFairyTale_RoyalRider_Modeling.unity) · [Build settings](ProjectSettings/EditorBuildSettings.asset) |
-| Runtime and controls | [Unity scripts](Assets/DigiPhant/Runtime/TDF) · [Gesture mappings](GESTURES_LOCKED.md) |
-| Python tracking | [Bridge](DigiPhantStarter/Tracking/bridge.py) · [Dependencies](DigiPhantStarter/Tracking/requirements.txt) |
-| Unity configuration | [Packages](Packages) · [Project settings](ProjectSettings) |
-| Design process | [Scene development notes](Assets/WinterFairyTale/SCENE_GUIDE.md) |
+| Enabled Unity scene | [Royal Rider](Unity-Project/Assets/WinterFairyTale/Scenes/WinterFairyTale_RoyalRider_Modeling.unity) · [Build settings](Unity-Project/ProjectSettings/EditorBuildSettings.asset) |
+| Runtime and controls | [Unity scripts](Unity-Project/Assets/DigiPhant/Runtime/TDF) · [Gesture mappings](Unity-Project/GESTURES_LOCKED.md) |
+| Python tracking | [Bridge](Unity-Project/DigiPhantStarter/Tracking/bridge.py) · [Dependencies](Unity-Project/DigiPhantStarter/Tracking/requirements.txt) |
+| Unity configuration | [Packages](Unity-Project/Packages) · [Project settings](Unity-Project/ProjectSettings) |
+| Design process | [Scene development notes](Unity-Project/Assets/WinterFairyTale/SCENE_GUIDE.md) |
 | Tested improvement and remaining limitation | [Group reflection](GROUP_REFLECTION.md) |
 
 Each student submits the [same team Git link](https://github.com/Isabel324amaze/Winter-Fairy-Tale-DigiPhant) under their own name.

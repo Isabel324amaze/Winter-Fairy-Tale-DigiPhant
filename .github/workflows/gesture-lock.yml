@@ -1,23 +1,32 @@
-# 🔒 Gesture recognition lock: every push and pull request checks that the locked files are exactly as approved
-# (GESTURES_LOCKED.md), then runs the tracking tests.
 name: Gesture lock and tests
-on:
-  push:
-  pull_request:
+on: [push, pull_request]
+permissions:
+  contents: read
 jobs:
   lock:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: Unity-Project
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
-      - name: Locked files are exactly as approved
+      - name: Restore the omitted pose model from the pinned starter
+        run: |
+          model=DigiPhantStarter/Tracking/pose_landmarker_full.task
+          curl --fail --silent --show-error --location --retry 3 \
+            https://raw.githubusercontent.com/kommanderpi/studentstarter/4e6dab5271c618d1c0bfb2022c41c0d37cd8d69f/Tracking/pose_landmarker_full.task -o "$model"
+          echo "4eaa5eb7a98365221087693fcc286334cf0858e2eb6e15b506aa4a7ecdcec4ad  $model" | sha256sum -c -
+      - name: Verify the original gesture lock
         run: |
           python DigiPhantStarter/Tracking/gesture_lock.py status
           python DigiPhantStarter/Tracking/gesture_lock.py verify
       - name: Tracking tests
-        working-directory: DigiPhantStarter/Tracking
+        working-directory: Unity-Project/DigiPhantStarter/Tracking
         run: |
-          pip install -r requirements.txt
-          python -m unittest discover
+          python -m pip install -r requirements.txt
+          python -m unittest discover -v

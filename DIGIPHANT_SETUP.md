@@ -8,7 +8,7 @@ Start in an empty parent directory. If the checksum check fails, download the ar
 
 ```sh
 git clone --depth 1 https://github.com/Isabel324amaze/Winter-Fairy-Tale-DigiPhant.git Winter-Fairy-Tale-Submission
-cd Winter-Fairy-Tale-Submission
+cd Winter-Fairy-Tale-Submission/Unity-Project
 mkdir -p .restore
 git init .restore/starter
 git -C .restore/starter remote add origin https://github.com/kommanderpi/studentstarter.git
@@ -20,7 +20,7 @@ unzip -q "$archive" -d .restore &&
 python3.14 restore_assets.py --starter .restore/starter --team .restore/TeamAssets
 ```
 
-Expect “Verified 610 assets”. The [manifest](restore-manifest.json) identifies the source and SHA-256 of each file. The starter supplies 44 payloads including the shared elephant assets and the full pose model. Team art, music, cutscenes and other omitted files come from the verified Drive archive. The restore script preserves the submitted Unity metadata and refuses to replace mismatched files. Keep the .restore folder outside version control. Open Unity only after the restore succeeds.
+Expect “Verified 610 assets”. The [manifest](Unity-Project/restore-manifest.json) identifies the source and SHA-256 of each file. The starter supplies 44 payloads including the shared elephant assets and the full pose model. Team art, music, cutscenes and other omitted files come from the verified Drive archive. The restore script preserves the submitted Unity metadata and refuses to replace mismatched files. Keep the .restore folder outside version control. Open Unity only after the restore succeeds.
 
 ## 2. Start the webcam and the scene
 
@@ -35,7 +35,7 @@ cd ../..
 python3.14 DigiPhantStarter/Tracking/gesture_lock.py verify
 ```
 
-Add this folder to Unity Hub. Let the pinned packages and assets finish importing. Open `Assets/WinterFairyTale/Scenes/WinterFairyTale_RoyalRider_Modeling.unity` and press Play. Enter a team name and start the ride. Fit all three players' upper bodies in the webcam image with space between their arms. The mirrored preview uses P3 on the left, P1 in the middle and P2 on the right. The Python bridge sends MediaPipe pose data to Unity via localhost UDP port 5055. Camera preview and bridge controls use ports 5057 and 5056. Check the live preview and slot labels first if a player cannot bind. The [bridge source](DigiPhantStarter/Tracking/bridge.py), [requirements](DigiPhantStarter/Tracking/requirements.txt) and [gesture lock](DigiPhantStarter/Tracking/gesture_lock.json) ship here. The older COMPUTER_WEBCAM.md describes an earlier water-shop build. Use this guide for the final showcase.
+Add the **Unity-Project** folder to Unity Hub. Let the pinned packages and assets finish importing. Open `Assets/WinterFairyTale/Scenes/WinterFairyTale_RoyalRider_Modeling.unity` and press Play. Enter a team name and start the ride. Fit all three players' upper bodies in the webcam image with space between their arms. The mirrored preview uses P3 on the left, P1 in the middle and P2 on the right. The Python bridge sends MediaPipe pose data to Unity via localhost UDP port 5055. Camera preview and bridge controls use ports 5057 and 5056. Check the live preview and slot labels first if a player cannot bind. The [bridge source](Unity-Project/DigiPhantStarter/Tracking/bridge.py), [requirements](Unity-Project/DigiPhantStarter/Tracking/requirements.txt) and [gesture lock](Unity-Project/DigiPhantStarter/Tracking/gesture_lock.json) ship here. The older COMPUTER_WEBCAM.md describes an earlier water-shop build. Use this guide for the final showcase.
 
 ## 3. What the players do
 
@@ -49,6 +49,6 @@ Add this folder to Unity Hub. Let the pinned packages and assets finish importin
 
 ## 4. Record and verify
 
-To record the Game view, open the tracking panel (Tab during play), choose **Record performance** and then **Stop recording and save**. See the [recording guide](DigiPhantStarter/RECORDING.md). This capture path does not record game sound. For a performance submission with original audio, use a capture setup that records the game output and listen to the exported file before sharing it. Keep footage and intermediate frames outside the Git submission.
+To record the Game view, open the tracking panel (Tab during play), choose **Record performance** and then **Stop recording and save**. See the [recording guide](Unity-Project/DigiPhantStarter/RECORDING.md). This capture path does not record game sound. For a performance submission with original audio, use a capture setup that records the game output and listen to the exported file before sharing it. Keep footage and intermediate frames outside the Git submission.
 
 For this handoff we restored all 610 payloads into a separate checkout. A background Unity import opened the performance scene, traversed 6,858 transforms including inactive objects and found zero missing script components. Four runtime music clips loaded. The tracking suite passed all 61 tests, including the localhost preview test. This was an editor and automated test pass on macOS. Live three-player recognition, TV audio and Windows hardware were not retested in this pass.
